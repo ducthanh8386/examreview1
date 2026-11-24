@@ -2166,7 +2166,7 @@ function detectQuestionSubjectAndChapter(cleanText) {
 
   // Check Ho Chi Minh
   if (SUBJECTS_DATA.hochiminh && SUBJECTS_DATA.hochiminh.rawQuestions) {
-    for (let ch = 1; ch <= 3; ch++) {
+    for (let ch = 1; ch <= 6; ch++) {
       const rawList = SUBJECTS_DATA.hochiminh.rawQuestions[ch];
       if (rawList && rawList.some(q => q.question.trim() === cleanText)) {
         return { subjectId: 'hochiminh', chapter: ch };
@@ -2411,7 +2411,7 @@ function renderWrongQuestionsList() {
 
     let chapterLabel = `Chương ${item.chapter}`;
     if (itemSubject === 'logistics') chapterLabel = `Unit ${item.chapter}`;
-    else if (itemSubject === 'hochiminh') chapterLabel = `Phần ${item.chapter}`;
+    else if (itemSubject === 'hochiminh') chapterLabel = `Chương ${item.chapter}`;
 
     card.innerHTML = `
       <div class="wrong-card-top">

@@ -1502,128 +1502,290 @@ const EXAMS_DATA_LOGISTICS = {
 // =========================================================
 
 // =========================================================
-// MÔN 3: TƯ TƯỞNG HỒ CHÍ MINH (113 CÂU HỎI TRẮC NGHIỆM)
+// =========================================================
+// MÔN 3: TƯ TƯỞNG HỒ CHÍ MINH (145 CÂU HỎI TRẮC NGHIỆM - 6 CHƯƠNG CHUẨN ĐẠI HỌC)
 // =========================================================
 
-// 3.1 CẨM NANG LÝ THUYẾT TƯ TƯỞNG HỒ CHÍ MINH
+// 3.1 CẨM NANG LÝ THUYẾT TƯ TƯỞNG HỒ CHÍ MINH (6 CHƯƠNG)
 const THEORY_DATA_HOCHIMINH = [
   {
     chapter: 1,
-    title: "Phần 1. Khái Niệm, Cơ Sở & Quá Trình Hình Thành Tư Tưởng HCM",
+    title: "Chương 1. Khái Niệm, Đối Tượng, Phương Pháp Nghiên Cứu & Ý Nghĩa Học Tập",
     icon: "fa-solid fa-landmark",
     content: String.raw`
       <div class="theory-section">
-        <h3>1. Khái Niệm & Định Nghĩa Tư Tưởng Hồ Chí Minh</h3>
+        <h3>1. Khái Niệm Tư Tưởng Hồ Chí Minh</h3>
         <ul>
-          <li><strong>Thuật ngữ:</strong> Được hiểu theo nghĩa là <em>tư tưởng của một giai cấp, một dân tộc</em> đại biểu cho khát vọng độc lập, tự do và chủ nghĩa xã hội.</li>
-          <li><strong>Văn kiện Đại hội VII (1991):</strong> Cột mốc lịch sử khẳng định: <em>"Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động"</em>.</li>
-          <li><strong>Văn kiện Đại hội IX (2001):</strong> Định nghĩa hoàn chỉnh: <em>"Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại..."</em></li>
-          <li><strong>Mục đích:</strong> Xây dựng một nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh.</li>
+          <li><strong>Thuật ngữ:</strong> Được hiểu là <em>tư tưởng của một giai cấp, một dân tộc</em> đại biểu cho khát vọng độc lập, tự do, hạnh phúc và chủ nghĩa xã hội.</li>
+          <li><strong>Đại hội VII (1991):</strong> Khẳng định mốc lịch sử: <em>"Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động"</em>.</li>
+          <li><strong>Đại hội IX (2001) & Đại hội XI (2011):</strong> Định nghĩa hoàn chỉnh và sâu sắc: <em>"Tư tưởng Hồ Chí Minh là một hệ thống quan điểm toàn diện và sâu sắc về những vấn đề cơ bản của cách mạng Việt Nam, kết quả của sự vận dụng và phát triển sáng tạo chủ nghĩa Mác - Lênin vào điều kiện cụ thể của nước ta, kế thừa và phát triển các giá trị truyền thống tốt đẹp của dân tộc, tiếp thu tinh hoa văn hóa nhân loại; là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta, mãi mãi soi đường cho sự nghiệp cách mạng của nhân dân ta giành thắng lợi"</em>.</li>
+          <li><strong>Mục đích:</strong> Giải phóng dân tộc, giải phóng giai cấp, giải phóng con người; xây dựng nước Việt Nam hòa bình, thống nhất, độc lập, dân chủ và giàu mạnh.</li>
         </ul>
 
-        <h3>2. Cơ Sở Hình Thành Tư Tưởng Hồ Chí Minh</h3>
+        <h3>2. Đối Tượng Nghiên Cứu Môn Học</h3>
         <div class="formula-box">
-          <p><strong>Cơ sở thực tiễn:</strong></p>
+          <p>Bao gồm toàn bộ hệ thống các quan điểm, luận điểm lý luận của Hồ Chí Minh về cách mạng Việt Nam thể hiện qua:</p>
           <ul>
-            <li><em>Việt Nam:</em> Cuối thế kỷ XIX - đầu thế kỷ XX, mâu thuẫn chủ yếu là giữa toàn thể dân tộc Việt Nam với thực dân Pháp xâm lược và tay sai; phong trào yêu nước khủng hoảng sâu sắc về đường lối cứu nước.</li>
-            <li><em>Thế giới:</em> Chủ nghĩa tư bản chuyển từ tự do cạnh tranh sang giai đoạn đế quốc chủ nghĩa; Cách mạng Tháng Mười Nga (1917) thắng lợi mở ra thời đại mới - thời đại cách mạng vô sản.</li>
-          </ul>
-          <p><strong>Cơ sở lý luận & Nhân tố chủ quan:</strong></p>
-          <ul>
-            <li><strong>Chủ nghĩa Mác - Lênin:</strong> Là cơ sở lý luận giữ vai trò <em>quyết định</em> đối với bản chất khoa học và cách mạng của tư tưởng Hồ Chí Minh. Ưu điểm lớn nhất là <em>phương pháp làm việc biện chứng</em>.</li>
-            <li><strong>Giá trị truyền thống dân tộc:</strong> Chủ nghĩa yêu nước, tinh thần đoàn kết, ý chí tự lực tự cường, nhân ái khoan dung.</li>
-            <li><strong>Tinh hoa văn hóa nhân loại:</strong> Tiếp thu tư tưởng phương Đông (Nho giáo, Phật giáo, Lão giáo, Tôn Trung Sơn) và phương Tây (Tự do - Bình đẳng - Bác ái trong Đại cách mạng Pháp 1789, Tuyên ngôn Độc lập Mỹ 1776).</li>
-            <li><strong>Nhân tố chủ quan Hồ Chí Minh:</strong> Năng lực tư duy, trí tuệ sắc bén, phẩm chất đạo đức cao đẹp và hoạt động thực tiễn phong phú.</li>
+            <li>Hệ thống bài nói, bài viết, tác phẩm, chỉ thị, nghị quyết, lời kêu gọi của Người.</li>
+            <li>Quá trình hoạt động cách mạng thực tiễn chỉ đạo phong trào đấu tranh của Đảng và dân tộc.</li>
+            <li>Sự vận động, phát triển và hiện thực hóa tư tưởng Hồ Chí Minh trong thực tiễn cách mạng Việt Nam qua các thời kỳ lịch sử.</li>
           </ul>
         </div>
 
-        <h3>3. Các Giai Đoạn Hình Thành Và Phát Triển</h3>
-        <ol>
-          <li><strong>Trước năm 1911:</strong> Thời kỳ hình thành tư tưởng yêu nước và chí hướng cứu nước mới (ngày 5/6/1911 Người ra đi tìm đường cứu nước tại Bến cảng Nhà Rồng trên tàu Amiran Latouche-Tréville).</li>
-          <li><strong>Thời kỳ 1911 - 1920:</strong> Thời kỳ tìm thấy con đường cứu nước, giải phóng dân tộc (năm 1919 lấy tên Nguyễn Ái Quốc gửi Bản yêu sách của nhân dân An Nam tới Hội nghị Versailles; tháng 7/1920 đọc Sơ thảo Luận cương của Lênin và bỏ phiếu tán thành Quốc tế III).</li>
-          <li><strong>Thời kỳ 1920 - 1930:</strong> Thời kỳ hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam (thành lập Hội Việt Nam CMTN 1925, xuất bản <em>Bản án chế độ thực dân Pháp</em> 1925, <em>Đường Kách mệnh</em> 1927; sáng lập Đảng Cộng sản Việt Nam đầu năm 1930 với Cương lĩnh chính trị đầu tiên).</li>
-          <li><strong>Thời kỳ 1930 - 1941:</strong> Thời kỳ vượt qua khó khăn, thử thách, kiên trì giữ vững đường lối, phương pháp cách mạng Việt Nam đúng đắn, sáng tạo.</li>
-          <li><strong>Thời kỳ 1941 - 1969:</strong> Tư tưởng Hồ Chí Minh tiếp tục phát triển, hoàn thiện và thắng lợi rực rỡ (Cách mạng Tháng Tám, 2 cuộc kháng chiến chống Pháp và chống Mỹ).</li>
-        </ol>
+        <h3>3. Phương Pháp Luận & 3 Phương Pháp Cụ Thể</h3>
+        <ul>
+          <li><strong>Cơ sở phương pháp luận:</strong> Thế giới quan và phương pháp luận của <em>chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử Mác - Lênin</em>.</li>
+          <li><strong>Nguyên tắc phương pháp luận:</strong> Tính đảng và tính khoa học; Thống nhất lý luận và thực tiễn; Quan điểm lịch sử - cụ thể; Quan điểm toàn diện và phát triển.</li>
+          <li><strong>3 Phương pháp nghiên cứu cụ thể:</strong>
+            <ol>
+              <li><em>Phương pháp lịch sử và phương pháp lôgíc:</em> Lôgíc được rút ra từ diễn trình lịch sử chân thực, phản ánh bản chất quy luật.</li>
+              <li><em>Phương pháp phân tích văn bản kết hợp với hoạt động thực tiễn:</em> Đặt lời nói, bài viết vào hoàn cảnh thực tiễn cụ thể của Người.</li>
+              <li><em>Phương pháp chuyên ngành và liên ngành:</em> Kết hợp lịch sử Đảng, triết học, chính trị học, văn hóa học, đạo đức học...</li>
+            </ol>
+          </li>
+        </ul>
+
+        <h3>4. Ý Nghĩa Của Việc Học Tập Đối Với Sinh Viên</h3>
+        <ul>
+          <li>Nâng cao năng lực tư duy lý luận, phương pháp làm việc biện chứng khoa học.</li>
+          <li>Rèn luyện phẩm chất đạo đức cách mạng, bản lĩnh chính trị vững vàng, ý chí tự lực tự cường.</li>
+          <li>Bồi dưỡng lòng yêu nước, niềm tin tuyệt đối vào con đường độc lập dân tộc gắn liền với CNXH mà Bác và Đảng đã chọn.</li>
+        </ul>
       </div>
     `
   },
   {
     chapter: 2,
-    title: "Phần 2. Độc Lập Dân Tộc, CNXH, Đảng & Nhà Nước",
-    icon: "fa-solid fa-flag",
+    title: "Chương 2. Cơ Sở, Quá Trình Hình Thành & Phát Triển Tư Tưởng Hồ Chí Minh",
+    icon: "fa-solid fa-seedling",
     content: String.raw`
       <div class="theory-section">
-        <h3>1. Độc Lập Dân Tộc Gắn Liền Với Chủ Nghĩa Xã Hội</h3>
-        <ul>
-          <li><strong>Con đường duy nhất:</strong> <em>"Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản"</em>. Cách mạng tư sản Mỹ (1776) và Pháp (1789) là những cuộc cách mạng <em>"không đến nơi"</em>. Chỉ có Cách mạng Tháng Mười Nga là <em>"thành công và thành công đến nơi"</em> (tính triệt để).</li>
-          <li><strong>Khả năng chủ động:</strong> Cách mạng giải phóng dân tộc thuộc địa cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.</li>
-          <li><strong>Mối quan hệ:</strong> Độc lập dân tộc là tiền đề, điều kiện tiên quyết để tiến lên CNXH; CNXH là bảo đảm vững chắc nhất cho độc lập dân tộc. Độc lập phải gắn liền với tự do, cơm no áo ấm và hạnh phúc của nhân dân.</li>
-          <li><strong>Đặc điểm thời kỳ quá độ lên CNXH ở VN:</strong> Đặc điểm to nhất là <em>từ một nước nông nghiệp lạc hậu tiến thẳng lên chủ nghĩa xã hội, không phải trải qua giai đoạn phát triển tư bản chủ nghĩa</em>.</li>
-          <li><strong>Động lực của CNXH:</strong> Con người là động lực quyết định nhất; nguyên tắc phân phối chủ yếu là <em>làm theo năng lực, hưởng theo lao động</em>.</li>
-        </ul>
-
-        <h3>2. Tư Tưởng Về Đảng Cộng Sản Việt Nam</h3>
+        <h3>1. Cơ Sở Hình Thành Tư Tưởng Hồ Chí Minh</h3>
         <div class="formula-box">
-          <p><strong>Quy luật ra đời của Đảng (Sáng tạo của HCM):</strong></p>
-          <p style="text-align: center; font-weight: 700; color: #ef4444;">
-            Chủ nghĩa Mác - Lênin + Phong trào công nhân + Phong trào yêu nước = Đảng Cộng sản Việt Nam
-          </p>
+          <p><strong>Cơ sở thực tiễn:</strong></p>
           <ul>
-            <li><strong>Bản chất:</strong> Mang bản chất giai cấp công nhân, đại biểu trung thành cho lợi ích của giai cấp công nhân, nhân dân lao động và của toàn thể dân tộc.</li>
-            <li><strong>Nền tảng:</strong> Đảng phải lấy chủ nghĩa Mác - Lênin "làm cốt" (làm nền tảng tư tưởng và kim chỉ nam).</li>
-            <li><strong>Nguyên tắc hoạt động:</strong> Tập trung dân chủ; Tập thể lãnh đạo, cá nhân phụ trách; <em>Tự phê bình và phê bình</em> (thường xuyên và nghiêm túc); Kỷ luật nghiêm minh, tự giác; Đoàn kết thống nhất trong Đảng.</li>
-            <li><strong>Phẩm chất:</strong> "Đảng ta là đạo đức, là văn minh", là người cầm lái cho con thuyền cách mạng Việt Nam.</li>
+            <li><em>Việt Nam (cuối XIX - đầu XX):</em> Bị thực dân Pháp xâm lược; các phong trào yêu nước theo khuynh hướng phong kiến (Cần Vương) và dân chủ tư sản (Đông Du của Phan Bội Châu, Duy Tân của Phan Châu Trinh) đều thất bại vì khủng hoảng sâu sắc về đường lối và giai cấp lãnh đạo.</li>
+            <li><em>Thế giới:</em> Chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa; Cách mạng Tháng Mười Nga (1917) thành công mở ra thời đại mới; Quốc tế Cộng sản (Quốc tế III) ra đời (1919).</li>
           </ul>
+          <p><strong>Cơ sở lý luận & Tinh hoa văn hóa:</strong></p>
+          <ul>
+            <li><em>Truyền thống văn hóa dân tộc:</em> Chủ nghĩa yêu nước (dòng chảy cốt lõi xuyên suốt), tinh thần đoàn kết, tương thân tương ái, ý chí bất khuất tự lực tự cường.</li>
+            <li><em>Tinh hoa văn hóa phương Đông:</em> Nho giáo (triết lý hành động, tu thân tề gia, tinh thần nhân nghĩa), Phật giáo (từ bi, bác ái, bình đẳng), Lão giáo, Chủ nghĩa Tam dân của Tôn Trung Sơn (Dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc).</li>
+            <li><em>Tinh hoa văn hóa phương Tây:</em> Tự do - Bình đẳng - Bác ái của Đại cách mạng Pháp (1789), Tuyên ngôn Độc lập Mỹ (1776), tư tưởng dân chủ khai sáng.</li>
+            <li><strong>Chủ nghĩa Mác - Lênin:</strong> Cơ sở lý luận giữ vai trò <em>quyết định</em> đối với bản chất khoa học và cách mạng của tư tưởng Hồ Chí Minh. Ưu điểm lớn nhất là <em>phương pháp làm việc biện chứng</em>.</li>
+          </ul>
+          <p><strong>Nhân tố chủ quan Hồ Chí Minh:</strong> Khả năng tư duy độc lập tự chủ, sáng tạo; trái tim nhân ái yêu nước thương dân sâu sắc; vốn hiểu biết thực tiễn sâu rộng qua bôn ba khắp 4 châu lục.</p>
         </div>
 
-        <h3>3. Xây Dựng Nhà Nước Của Dân, Do Dân, Vì Dân</h3>
+        <h3>2. Năm Thời Kỳ Hình Thành Và Phát Triển</h3>
+        <ol>
+          <li><strong>Trước năm 1911:</strong> Hình thành tư tưởng yêu nước và chí hướng cứu nước mới (5/6/1911 Người ra đi tìm đường cứu nước tại Bến Nhà Rồng trên tàu Amiran Latouche-Tréville).</li>
+          <li><strong>Thời kỳ 1911 - 1920:</strong> Tìm thấy con đường cứu nước, giải phóng dân tộc (1919 gửi <em>Bản yêu sách của nhân dân An Nam</em> tới Hội nghị Versailles; tháng 7/1920 đọc <em>Sơ thảo Luận cương về vấn đề dân tộc và thuộc địa</em> của Lênin; tháng 12/1920 bỏ phiếu tán thành Quốc tế III và sáng lập Đảng Cộng sản Pháp).</li>
+          <li><strong>Thời kỳ 1920 - 1930:</strong> Hình thành những nội dung cơ bản tư tưởng về cách mạng Việt Nam (thành lập Hội VN Cách mạng Thanh niên 1925, xuất bản <em>Bản án chế độ thực dân Pháp</em> 1925, <em>Đường Kách mệnh</em> 1927; sáng lập Đảng Cộng sản Việt Nam đầu năm 1930 với <em>Cương lĩnh chính trị đầu tiên</em>).</li>
+          <li><strong>Thời kỳ 1930 - 1941:</strong> Vượt qua khó khăn, thử thách, kiên trì giữ vững đường lối cách mạng Việt Nam đúng đắn, sáng tạo.</li>
+          <li><strong>Thời kỳ 1941 - 1969:</strong> Tư tưởng tiếp tục phát triển, soi đường thắng lợi vẻ vang (Cách mạng Tháng Tám 1945, 2 cuộc kháng chiến chống Pháp và chống Mỹ).</li>
+        </ol>
+
+        <h3>3. Ý Nghĩa Lịch Sử Của Tư Tưởng Hồ Chí Minh</h3>
         <ul>
-          <li><strong>Bản chất giai cấp:</strong> Nhà nước Việt Nam mang <em>bản chất giai cấp công nhân</em>, có tính nhân dân và tính dân tộc sâu sắc.</li>
-          <li><strong>Nhà nước của dân:</strong> Mọi quyền lực nhà nước và trong xã hội đều thuộc về nhân dân; nhân dân là người chủ.</li>
-          <li><strong>Nhà nước do dân:</strong> Do dân lựa chọn, bầu ra đại biểu, dân ủng hộ, nuôi dưỡng và kiểm soát.</li>
-          <li><strong>Nhà nước vì dân:</strong> Phục vụ lợi ích và nguyện vọng chính đáng của nhân dân; cán bộ là công bộc, đầy tớ của dân. <em>"Việc gì lợi cho dân, ta phải hết sức làm. Việc gì hại đến dân, ta phải hết sức tránh"</em>.</li>
-          <li><strong>Nhà nước pháp quyền:</strong> Nhà nước hợp hiến, hợp pháp (Chủ tịch Hồ Chí Minh đã ký 16 đạo luật và nhiều sắc lệnh xây dựng nền pháp lý), thượng tôn pháp luật kết hợp nhuần nhuyễn với đạo đức cách mạng.</li>
-          <li><strong>Chống "Giặc nội xâm":</strong> Quyết liệt phòng, chống 3 căn bệnh nguy hiểm trong bộ máy nhà nước: <em>Tham ô, lãng phí, quan liêu</em>.</li>
+          <li>Đối với cách mạng Việt Nam: Nền tảng tư tưởng, kim chỉ nam hành động, ngọn cờ tập hợp và đoàn kết toàn dân tộc đưa cách mạng đi từ thắng lợi này đến thắng lợi khác.</li>
+          <li>Đối với thế giới: Đóng góp to lớn cho phong trào giải phóng dân tộc thuộc địa, củng cố hòa bình và tiến bộ xã hội nhân loại.</li>
         </ul>
       </div>
     `
   },
   {
     chapter: 3,
-    title: "Phần 3. Đại Đoàn Kết Toàn Dân Tộc & Đoàn Kết Quốc Tế",
+    title: "Chương 3. Tư Tưởng Hồ Chí Minh Về Độc Lập Dân Tộc & Chủ Nghĩa Xã Hội",
+    icon: "fa-solid fa-flag",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Tư Tưởng Về Độc Lập Dân Tộc</h3>
+        <ul>
+          <li><strong>Quyền thiêng liêng:</strong> Độc lập, tự do là quyền bất khả xâm phạm của mọi dân tộc: <em>"Không có gì quý hơn độc lập, tự do"</em> (1966).</li>
+          <li><strong>Độc lập gắn với hạnh phúc:</strong> <em>"Nước độc lập mà dân không hưởng hạnh phúc tự do, thì độc lập cũng chẳng có nghĩa lý gì"</em>; <em>"Tôi chỉ có một sự ham muốn, ham muốn tột bậc, là làm sao cho nước ta được hoàn toàn độc lập, dân ta được hoàn toàn tự do, đồng bào ai cũng có cơm ăn, áo mặc, ai cũng được học hành"</em> (1/1946).</li>
+          <li><strong>Con đường cứu nước:</strong> <em>"Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản"</em>. Cách mạng tư sản Mỹ (1776) và Pháp (1789) là những cuộc cách mạng <em>"không đến nơi"</em>; chỉ có Cách mạng Tháng Mười Nga là <em>"thành công và thành công đến nơi"</em>.</li>
+          <li><strong>Lực lượng cách mạng:</strong> Toàn dân tộc, trong đó <em>"công nông là gốc cách mạng"</em>, còn tiểu tư sản, trí thức là bầu bạn tin cậy.</li>
+          <li><strong>Tính chủ động của cách mạng thuộc địa:</strong> Cách mạng giải phóng dân tộc ở thuộc địa không phụ thuộc thụ động vào cách mạng vô sản ở chính quốc, mà có tính chủ động sáng tạo và có khả năng giành thắng lợi trước cách mạng ở chính quốc.</li>
+          <li><strong>Bạo lực cách mạng:</strong> Kết hợp khởi nghĩa vũ trang với đấu tranh chính trị của quần chúng; kháng chiến toàn dân, toàn diện, trường kỳ, tự lực cánh sinh.</li>
+        </ul>
+
+        <h3>2. Tư Tưởng Về Chủ Nghĩa Xã Hội & Thời Kỳ Quá Độ</h3>
+        <div class="formula-box">
+          <p><strong>Bản chất & Mục tiêu CNXH:</strong></p>
+          <ul>
+            <li><em>Bản chất:</em> Là chế độ xã hội do nhân dân làm chủ, có nền kinh tế phát triển cao gắn liền với khoa học công nghệ, xã hội công bằng, dân chủ, văn minh.</li>
+            <li><em>Động lực:</em> Con người là động lực quyết định nhất; kết hợp hài hòa lợi ích cá nhân, tập thể và toàn xã hội.</li>
+            <li><em>Nguyên tắc phân phối chủ yếu:</em> <strong>Làm theo năng lực, hưởng theo lao động</strong>.</li>
+          </ul>
+          <p><strong>Đặc điểm thời kỳ quá độ lên CNXH ở Việt Nam:</strong></p>
+          <p style="text-align: center; font-weight: 700; color: #ef4444;">
+            Đặc điểm lớn nhất, to nhất là: Từ một nước nông nghiệp lạc hậu tiến thẳng lên CNXH không phải kinh qua giai đoạn phát triển tư bản chủ nghĩa.
+          </p>
+          <ul>
+            <li><em>Nhiệm vụ kinh tế cốt lõi:</em> Công nghiệp hóa XHCN, phát triển nông nghiệp toàn diện, củng cố kinh tế quốc doanh giữ vai trò chủ đạo.</li>
+          </ul>
+        </div>
+
+        <h3>3. Mối Quan Hệ Giữa Độc Lập Dân Tộc & Chủ Nghĩa Xã Hội</h3>
+        <ul>
+          <li><strong>Độc lập dân tộc:</strong> Là tiền đề, điều kiện tiên quyết hàng đầu để tiến lên chủ nghĩa xã hội.</li>
+          <li><strong>Chủ nghĩa xã hội:</strong> Là cơ sở bảo đảm vững chắc nhất, triệt để nhất cho độc lập dân tộc bền vững.</li>
+          <li><strong>Mục tiêu bất biến:</strong> Độc lập dân tộc gắn liền với chủ nghĩa xã hội là sợi chỉ đỏ xuyên suốt đường lối cách mạng Việt Nam.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    chapter: 4,
+    title: "Chương 4. Tư Tưởng Về Đảng Cộng Sản Việt Nam & Nhà Nước Của Dân, Do Dân, Vì Dân",
+    icon: "fa-solid fa-landmark-dome",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Tư Tưởng Về Đảng Cộng Sản Việt Nam</h3>
+        <div class="formula-box">
+          <p><strong>Quy luật ra đời của Đảng (Luận điểm sáng tạo độc đáo của HCM):</strong></p>
+          <p style="text-align: center; font-weight: 700; color: #ef4444;">
+            Chủ nghĩa Mác - Lênin + Phong trào công nhân + Phong trào yêu nước = Đảng Cộng sản Việt Nam
+          </p>
+          <ul>
+            <li><strong>Bản chất:</strong> Đảng mang bản chất giai cấp công nhân, đại biểu trung thành cho lợi ích của giai cấp công nhân, nhân dân lao động và của toàn thể dân tộc Việt Nam.</li>
+            <li><strong>Nền tảng:</strong> Đảng phải lấy chủ nghĩa Mác - Lênin làm cốt, làm nền tảng tư tưởng và kim chỉ nam.</li>
+            <li><strong>Phẩm chất:</strong> <em>"Đảng ta là đạo đức, là văn minh"</em> (1960), là người đầy tớ thật trung thành của nhân dân, người cầm lái cho con thuyền cách mạng.</li>
+            <li><strong>Nguyên tắc tổ chức và sinh hoạt Đảng:</strong>
+              <ol>
+                <li>Tập trung dân chủ (nguyên tắc căn bản nhất).</li>
+                <li>Tập thể lãnh đạo, cá nhân phụ trách.</li>
+                <li><em>Tự phê bình và phê bình</em> (nguyên tắc sinh hoạt thường xuyên, vũ khí sắc bén để nâng cao chất lượng Đảng như rửa mặt hằng ngày).</li>
+                <li>Kỷ luật nghiêm minh, tự giác.</li>
+                <li>Đoàn kết thống nhất trong Đảng (giữ gìn đoàn kết như giữ gìn con ngươi của mắt mình).</li>
+              </ol>
+            </li>
+          </ul>
+        </div>
+
+        <h3>2. Tư Tưởng Về Nhà Nước Của Dân, Do Dân, Vì Dân</h3>
+        <ul>
+          <li><strong>Bản chất giai cấp:</strong> Nhà nước mang <em>bản chất giai cấp công nhân</em>, thống nhất với tính nhân dân và tính dân tộc sâu sắc.</li>
+          <li><strong>Nhà nước của nhân dân:</strong> Mọi quyền lực trong nước và xã hội đều thuộc về nhân dân; nhân dân là người chủ đất nước.</li>
+          <li><strong>Nhà nước do nhân dân:</strong> Do dân lựa chọn bầu ra qua phổ thông đầu phiếu, dân ủng hộ, nuôi dưỡng, đóng thuế và kiểm soát, phê bình bộ máy.</li>
+          <li><strong>Nhà nước vì nhân dân:</strong> Phục vụ quyền lợi chính đáng của nhân dân; cán bộ là công bộc: <em>"Việc gì lợi cho dân, ta phải hết sức làm. Việc gì hại đến dân, ta phải hết sức tránh"</em> (10/1945).</li>
+          <li><strong>Nhà nước pháp quyền:</strong>
+            <ul>
+              <li>Hợp hiến, hợp pháp: Tổ chức Tổng tuyển cử 6/1/1946; ban hành Hiến pháp 1946 và Hiến pháp 1959; ký 16 đạo luật và 613 sắc lệnh.</li>
+              <li>Cơ chế phân công, phối hợp thi hành quyền lực giữa: <strong>Lập pháp, Hành pháp và Tư pháp</strong>.</li>
+              <li>Thượng tôn pháp luật đi đôi với đề cao đạo đức cách mạng.</li>
+            </ul>
+          </li>
+          <li><strong>Phòng chống "Giặc nội xâm":</strong> Quyết liệt chống 3 căn bệnh hủy hoại bộ máy: <strong>Tham ô, Lãng phí, Quan liêu</strong>.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    chapter: 5,
+    title: "Chương 5. Tư Tưởng Về Đại Đoàn Kết Toàn Dân Tộc & Đoàn Kết Quốc Tế",
     icon: "fa-solid fa-users",
     content: String.raw`
       <div class="theory-section">
         <h3>1. Tư Tưởng Về Đại Đoàn Kết Toàn Dân Tộc</h3>
         <ul>
-          <li><strong>Vị trí, vai trò:</strong> Đại đoàn kết toàn dân tộc không phải là thủ đoạn chính trị hay sách lược nhất thời, mà là <em>vấn đề có ý nghĩa chiến lược</em> xuyên suốt, quyết định thành bại của cách mạng: <em>"Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công"</em>.</li>
-          <li><strong>Lực lượng & Chủ thể:</strong> Toàn thể nhân dân Việt Nam, mọi người con đất Việt có lòng yêu nước, không phân biệt dân tộc, tôn giáo, đảng phái, giai cấp, quá khứ.</li>
-          <li><strong>Nền tảng:</strong> Khối liên minh giữa <em>giai cấp công nhân, giai cấp nông dân và tầng lớp trí thức</em>, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.</li>
-          <li><strong>Hình thức tổ chức:</strong> <em>Mặt trận dân tộc thống nhất</em> (Hội phản đế đồng minh 1930, Mặt trận Việt Minh 1941, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam). Hoạt động theo nguyên tắc hiệp thương dân chủ và đồng thuận.</li>
-          <li><strong>Hạt nhân đoàn kết:</strong> Yếu tố quyết định, làm hạt nhân cho khối đại đoàn kết toàn dân tộc chính là <em>sự đoàn kết, thống nhất trong Đảng</em>.</li>
+          <li><strong>Vị trí chiến lược:</strong> Là vấn đề chiến lược sống còn, quyết định mọi thắng lợi: <em>"Đoàn kết, đoàn kết, đại đoàn kết. Thành công, thành công, đại thành công"</em>.</li>
+          <li><strong>Chủ thể & Lực lượng:</strong> Toàn thể nhân dân Việt Nam, mọi con dân đất Việt có lòng ái quốc, không phân biệt dân tộc, tín ngưỡng tôn giáo, giai cấp, quá khứ.</li>
+          <li><strong>Nền tảng:</strong> Khối liên minh giữa <strong>Giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức</strong>, do Đảng Cộng sản lãnh đạo.</li>
+          <li><strong>Hình thức tổ chức:</strong> <strong>Mặt trận dân tộc thống nhất</strong> (Mặt trận Việt Minh 1941, Mặt trận Liên Việt, Mặt trận Tổ quốc Việt Nam). Hoạt động theo nguyên tắc hiệp thương dân chủ và đồng thuận.</li>
+          <li><strong>Hạt nhân đoàn kết:</strong> Sự đoàn kết thống nhất vững chắc trong nội bộ Đảng Cộng sản.</li>
+          <li><strong>3 Phương thức xây dựng:</strong> (1) Tuyên truyền giáo dục sâu rộng; (2) Tổ chức trong Mặt trận dân tộc thống nhất; (3) Đoàn kết qua phong trào hành động thực tiễn cách mạng.</li>
         </ul>
 
         <h3>2. Tư Tưởng Về Đoàn Kết Quốc Tế</h3>
         <div class="formula-box">
-          <p><strong>Mục tiêu & Lực lượng:</strong></p>
+          <p><strong>Mục tiêu & Lực lượng đoàn kết:</strong></p>
           <ul>
-            <li>Nhằm kết hợp <em>sức mạnh dân tộc với sức mạnh thời đại</em> tạo sức mạnh tổng hợp to lớn cho cách mạng.</li>
-            <li>Lực lượng đoàn kết gồm: Phong trào cộng sản và công nhân quốc tế; Phong trào đấu tranh giải phóng dân tộc; và Phong trào hòa bình, dân chủ, tiến bộ trên toàn thế giới.</li>
+            <li>Kết hợp <em>sức mạnh dân tộc với sức mạnh thời đại</em> tạo sức mạnh tổng hợp to lớn.</li>
+            <li><strong>3 Lực lượng quốc tế cần đoàn kết:</strong>
+              <ol>
+                <li>Phong trào cộng sản và công nhân quốc tế.</li>
+                <li>Phong trào đấu tranh giải phóng dân tộc ở các nước thuộc địa.</li>
+                <li>Phong trào hòa bình, dân chủ và tiến bộ xã hội trên toàn thế giới.</li>
+              </ol>
+            </li>
           </ul>
           <p><strong>Nguyên tắc ngoại giao & đoàn kết:</strong></p>
           <ul>
-            <li>Dựa trên nguyên tắc <em>độc lập, tự chủ, tự lực cánh sinh</em>: <em>"Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập"</em> (13/7/1952). Nội lực giữ vai trò quyết định, ngoại lực chỉ phát huy tác dụng thông qua nội lực.</li>
-            <li>Đoàn kết trên cơ sở bình đẳng, tôn trọng độc lập chủ quyền, vì hòa bình và công lý: <em>"Làm bạn với tất cả nước dân chủ và không gây thù oán với một ai"</em> (9/1947).</li>
-            <li>Giương cao ngọn cờ: <em>Độc lập dân tộc gắn liền với chủ nghĩa xã hội</em> và khẩu hiệu của Lênin: <em>"Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại!"</em>.</li>
+            <li><strong>Độc lập, tự chủ, tự lực cánh sinh:</strong> <em>"Một dân tộc không tự lực cánh sinh mà cứ ngồi chờ dân tộc khác giúp đỡ thì không xứng đáng được độc lập"</em> (1952); <em>"Muốn người ta giúp cho thì trước hết mình phải tự giúp lấy mình"</em>.</li>
+            <li>Đoàn kết trên cơ sở bình đẳng, tôn trọng chủ quyền, không can thiệp nội bộ: <em>"Làm bạn với tất cả nước dân chủ và không gây thù oán với một ai"</em> (1947).</li>
+            <li>Tinh thần quốc tế trong sáng: <em>"Quan sơn muôn dặm một nhà. Bốn phương vô sản đều là anh em"</em>.</li>
           </ul>
         </div>
+      </div>
+    `
+  },
+  {
+    chapter: 6,
+    title: "Chương 6. Tư Tưởng Về Văn Hóa, Đạo Đức & Xây Dựng Con Người",
+    icon: "fa-solid fa-heart",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Tư Tưởng Hồ Chí Minh Về Văn Hóa</h3>
+        <ul>
+          <li><strong>Định nghĩa văn hóa (tháng 8/1943 trong Nhật ký trong tù):</strong> <em>"Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về ăn, mặc, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa"</em>.</li>
+          <li><strong>Vị trí của văn hóa:</strong> Văn hóa là một trong bốn trụ cột phát triển ngang hàng với kinh tế, chính trị và xã hội.</li>
+          <li><strong>Mối quan hệ mật thiết:</strong>
+            <ul>
+              <li><em>Với chính trị:</em> <strong>Giải phóng chính trị mở đường cho văn hóa phát triển</strong> (Chính trị có được giải phóng thì văn hóa mới được tự do phát triển). Động lực của văn hóa chính trị là <em>"soi đường cho quốc dân đi, lãnh đạo quốc dân để thực hiện độc lập tự chủ, tự cường"</em>.</li>
+              <li><em>Với kinh tế:</em> Kinh tế thuộc cơ sở hạ tầng quyết định kiến trúc thượng tầng văn hóa; ngược lại văn hóa thúc đẩy kinh tế phát triển bền vững.</li>
+              <li><em>Với xã hội:</em> Giải phóng xã hội tạo điều kiện cho văn hóa phát triển nở rộ.</li>
+            </ul>
+          </li>
+          <li><strong>Tính chất nền văn hóa mới:</strong> <strong>Dân tộc - Khoa học - Đại chúng</strong> (nêu lần đầu trong <em>Đề cương văn hóa Việt Nam 1943</em>). Hiện nay Đảng ta xác định: <em>Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc</em>.</li>
+          <li><strong>Chiến sĩ văn hóa:</strong> <em>"Văn hóa nghệ thuật cũng là một mặt trận. Anh chị em là chiến sĩ trên mặt trận ấy"</em> (1951). Tác phẩm văn nghệ là vũ khí sắc bén trong đấu tranh cách mạng, xây dựng xã hội mới và con người mới.</li>
+        </ul>
+
+        <h3>2. Tư Tưởng Về Đạo Đức Cách Mạng</h3>
+        <div class="formula-box">
+          <p><strong>Vai trò của đạo đức cách mạng:</strong></p>
+          <ul>
+            <li>Là cái gốc, nền tảng của người cách mạng: <em>"Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân"</em> (<em>Sửa đổi lối làm việc</em>, 1947).</li>
+            <li><em>"Mọi việc thành hay là bại, chủ chốt là do cán bộ cách mạng có thấm nhuần đạo đức, hay là không"</em>.</li>
+            <li><em>"Quần chúng chỉ quý mến những người có tư cách đạo đức"</em> (1949).</li>
+          </ul>
+          <p><strong>Bốn chuẩn mực đạo đức cách mạng cơ bản:</strong></p>
+          <ol>
+            <li><strong>Trung với nước, hiếu với dân:</strong> Chuẩn mực đạo đức tối cao và quan trọng nhất. Tận tụy phục vụ nhân dân, tuyệt đối không lên mặt "quan cách mạng".</li>
+            <li><strong>Cần, kiệm, liêm, chính, chí công vô tư:</strong> Phẩm chất đạo đức trung tâm đời thường. <em>Cần</em> là lao động cần cù, sáng tạo; <em>Kiệm</em> là tiết kiệm thì giờ, sức lao động, tiền của của dân, của nước, của bản thân; <em>Liêm</em> là trong sạch không tham lam; <em>Chính</em> là ngay thẳng, đứng đắn; <em>Chí công vô tư</em> là đặt lợi ích Đảng, dân tộc lên trên hết.</li>
+            <li><strong>Yêu thương con người, sống có tình có nghĩa:</strong> Trên lập trường giai cấp công nhân, dành cho những người nghèo khổ, bị áp bức không phân biệt màu da, dân tộc.</li>
+            <li><strong>Tinh thần quốc tế trong sáng:</strong> Thủy chung, chí nghĩa chí tình vì hòa bình và độc lập tự do thế giới.</li>
+          </ol>
+          <p><strong>Ba nguyên tắc tu dưỡng đạo đức cách mạng:</strong></p>
+          <ol>
+            <li><strong>Nói đi đôi với làm, phải nêu gương về đạo đức:</strong> <em>"Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền"</em>.</li>
+            <li><strong>Xây đi đôi với chống:</strong> Xây dựng đức tính tốt đẹp gắn liền với kiên quyết quét sạch chủ nghĩa cá nhân và tệ quan liêu lãng phí.</li>
+            <li><strong>Phải tu dưỡng đạo đức suốt đời:</strong> Đạo đức cách mạng không phải từ trên trời rơi xuống, mà do khổ công rèn luyện hằng ngày như ngọc càng mài càng sáng, vàng càng luyện càng trong.</li>
+          </ol>
+        </div>
+
+        <h3>3. Tư Tưởng Về Xây Dựng Con Người</h3>
+        <ul>
+          <li><strong>Quan niệm về con người:</strong> Con người là một chỉnh thể thống nhất về trí lực, tâm lực, thể lực, đa dạng bởi các mối quan hệ xã hội.</li>
+          <li><strong>Vai trò:</strong> Con người vừa là <strong>mục tiêu</strong> cao nhất, vừa là <strong>động lực</strong> quyết định nhất của sự nghiệp cách mạng và sự phát triển xã hội.</li>
+          <li><strong>Ý nghĩa chiến lược:</strong> Vừa cấp bách vừa lâu dài: <em>"Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người"</em>.</li>
+          <li><strong>4 Nội dung xây dựng con người mới toàn diện:</strong>
+            <ol>
+              <li>Xây dựng về <em>tư tưởng, lý tưởng cách mạng</em> (trung thành với Tổ quốc và CNXH).</li>
+              <li>Xây dựng về <em>đạo đức, lối sống trong sáng</em>, có tinh thần làm chủ tập thể.</li>
+              <li>Nâng cao <em>trình độ học vấn, trí tuệ, năng lực chuyên môn nghiệp vụ</em>.</li>
+              <li>Rèn luyện <em>thể chất khỏe mạnh, tác phong công nghiệp, kỷ luật khoa học</em>.</li>
+            </ol>
+          </li>
+        </ul>
       </div>
     `
   }
 ];
 
-const RAW_QUESTIONS_HCM_P1 = [
+// 3.2 NGÂN HÀNG CÂU HỎI THEO 6 CHƯƠNG CHUẨN
+const RAW_QUESTIONS_HCM_CH1 = [
   {
     "question": "Thuật ngữ “tư tưởng Hồ Chí Minh” được dùng theo nghĩa nào?",
     "options": [
@@ -1789,6 +1951,20 @@ const RAW_QUESTIONS_HCM_P1 = [
     "correctIndex": 3,
     "explanation": "Đáp án chính xác: \"Để phân tích và giải quyết các vấn đề cụ thể của cách mạng Việt Nam.\""
   },
+  {
+    "question": "Có mấy phương pháp cụ thể khi nghiên cứu môn Tư tưởng Hồ Chí Minh?",
+    "options": [
+      "2 phương pháp",
+      "3 phương pháp",
+      "4 phương pháp",
+      "5 phương pháp"
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"3 phương pháp\" (Phương pháp lịch sử và phương pháp lôgíc; Phương pháp phân tích văn bản kết hợp với hoạt động thực tiễn; Phương pháp chuyên ngành, liên ngành)."
+  }
+];
+
+const RAW_QUESTIONS_HCM_CH2 = [
   {
     "question": "Hồ Chí Minh đã tiếp thu được giá trị tư tưởng nào sau đây trong Đại cách mạng Pháp 1789?",
     "options": [
@@ -2019,10 +2195,21 @@ const RAW_QUESTIONS_HCM_P1 = [
     ],
     "correctIndex": 2,
     "explanation": "Đáp án chính xác: \"1925\""
+  },
+  {
+    "question": "Tư tưởng Hồ Chí Minh có ý nghĩa như thế nào đối với cách mạng Việt Nam?",
+    "options": [
+      "Chỉ có ý nghĩa trong thời kỳ kháng chiến cứu nước.",
+      "Là kinh nghiệm quý báu cho giai cấp công nhân.",
+      "Là tài sản tinh thần vô cùng to lớn và quý giá, mãi mãi soi đường cho sự nghiệp cách mạng của dân tộc ta giành thắng lợi.",
+      "Là sự sao chép nguyên mẫu học thuyết cách mạng phương Tây."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Là tài sản tinh thần vô cùng to lớn và quý giá, mãi mãi soi đường cho sự nghiệp cách mạng của dân tộc ta giành thắng lợi.\""
   }
 ];
 
-const RAW_QUESTIONS_HCM_P2 = [
+const RAW_QUESTIONS_HCM_CH3 = [
   {
     "question": "Theo tư tưởng Hồ Chí Minh, cách mạng giải phóng dân tộc muốn giành thắng lợi phải do ai lãnh đạo?",
     "options": [
@@ -2189,6 +2376,141 @@ const RAW_QUESTIONS_HCM_P2 = [
     "explanation": "Đáp án chính xác: \"21/01/1946\""
   },
   {
+    "question": "Theo Hồ Chí Minh, mối quan hệ giữa cách mạng giải phóng dân tộc và cách mạng vô sản ở chính quốc được thể hiện như thế nào?",
+    "options": [
+      "Cách mạng giải phóng dân tộc và cách mạng vô sản ở chính quốc không liên quan gì tới nhau.",
+      "Cách mạng giải phóng dân tộc phải phụ thuộc vào cách mạng vô sản ở chính quốc.",
+      "Cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.",
+      "Cách mạng vô sản ở chính quốc phụ thuộc vào cách mạng thuộc địa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.\""
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, độc lập dân tộc bao gồm mấy nội dung cơ bản?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"4\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội, chúng ta cần thực hiện những nhiệm vụ gì?",
+    "options": [
+      "Nhiệm vụ văn hóa.",
+      "Nhiệm vụ chính trị.",
+      "Nhiệm vụ chính trị, kinh tế, văn hóa và quan hệ xã hội.",
+      "Nhiệm vụ kinh tế."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Nhiệm vụ chính trị, kinh tế, văn hóa và quan hệ xã hội.\""
+  },
+  {
+    "question": "“Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công và thành công đến nơi…”. Luận điểm này của Hồ Chí Minh khẳng định điều gì?",
+    "options": [
+      "Tính quần chúng của cách mạng vô sản.",
+      "Tính nhân văn của cách mạng vô sản.",
+      "Tính triệt để của cách mạng vô sản.",
+      "Tính lịch sử của cách mạng vô sản."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Tính triệt để của cách mạng vô sản.\""
+  },
+  {
+    "question": "Mục tiêu và con đường cách mạng Chí Minh đã lựa chọn là gì?",
+    "options": [
+      "Độc lập dân tộc.",
+      "Giải phóng dân tộc.",
+      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
+      "Giải phóng giai cấp."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Độc lập dân tộc gắn liền với chủ nghĩa xã hội.\""
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội được thể hiện như thế nào?",
+    "options": [
+      "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội.",
+      "Chủ nghĩa xã hội là cơ sở để giành độc lập dân tộc.",
+      "Độc lập dân tộc là điều kiện đảm bảo cho quá trình xây dựng chủ nghĩa xã hội.",
+      "Độc lập dân tộc và chủ nghĩa xã hội là 2 phạm trù riêng biệt không liên quan đến nhau."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội.\""
+  },
+  {
+    "question": "Hồ Chí Minh khẳng định: Chỉ có trong chế độ xã hội chủ nghĩa, con người mới được thực hiện điều gì?",
+    "options": [
+      "Thỏa mãn nhu cầu vật chất và nhu cầu tinh thần.",
+      "Có điều kiện để phát huy năng lực, trí tuệ của bản thân.",
+      "Có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách và sở trường riêng của mình.",
+      "Có điều kiện để thực hiện quyền làm chủ, được quyền sở hữu tư liệu sản xuất."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách và sở trường riêng của mình.\""
+  },
+  {
+    "question": "“Công nông là gốc cách mạng, còn học trò, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn cách mệnh công nông” được Hồ Chí minh đề cập đến điều gì?",
+    "options": [
+      "Mục tiêu của cách mạng.",
+      "Nhiệm vụ của cách mạng.",
+      "Lực lượng cách mạng.",
+      "Phương pháp cách mạng."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Lực lượng cách mạng.\""
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, chủ nghĩa xã hội thuộc giai đoạn phát triển nào của hình thái kinh tế - xã hội Cộng sản chủ nghĩa?",
+    "options": [
+      "Giai đoạn thấp.",
+      "Giai đoạn giữa.",
+      "Giai đoạn cao.",
+      "Giai đoạn trước."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Giai đoạn thấp.\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, đặc điểm nổi bật trong quan hệ xã hội của chủ nghĩa xã hội là gì?",
+    "options": [
+      "Đảm bảo sự công bằng, hợp lý trong các quan hệ xã hội.",
+      "Con người được thỏa mãn các nhu cầu xã hội.",
+      "Con người được thỏa mãn các nhu cầu văn hóa.",
+      "Đảm bảo đời sống vật chất được đầy đủ."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Đảm bảo sự công bằng, hợp lý trong các quan hệ xã hội.\""
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
+    "options": [
+      "Làm ít, hưởng vừa đủ.",
+      "Phân phối bình quân cho tất cả mọi người.",
+      "Làm theo năng lực, hưởng theo nhu cầu.",
+      "Làm theo năng lực, hưởng theo lao động."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án chính xác: \"Làm theo năng lực, hưởng theo lao động.\""
+  },
+  {
+    "question": "“Bất kì đàn ông, đàn bà, bất kì người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ Quốc”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
+    "options": [
+      "Lời kêu gọi toàn quốc kháng chiến.",
+      "Bản án chế độ thực dân Pháp.",
+      "Đường Cách mệnh.",
+      "Tuyên ngôn độc lập."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Lời kêu gọi toàn quốc kháng chiến.\""
+  }
+];
+
+const RAW_QUESTIONS_HCM_CH4 = [
+  {
     "question": "Đảng Cộng sản Việt Nam ra đời vào ngày, tháng, năm nào, tại đâu?",
     "options": [
       "Ngày 03/02/1929 tại Tân Trào - Việt Nam.",
@@ -2354,94 +2676,6 @@ const RAW_QUESTIONS_HCM_P2 = [
     "explanation": "Đáp án chính xác: \"Lập pháp, hành pháp và tư pháp.\""
   },
   {
-    "question": "Theo Hồ Chí Minh, mối quan hệ giữa cách mạng giải phóng dân tộc và cách mạng vô sản ở chính quốc được thể hiện như thế nào?",
-    "options": [
-      "Cách mạng giải phóng dân tộc và cách mạng vô sản ở chính quốc không liên quan gì tới nhau.",
-      "Cách mạng giải phóng dân tộc phải phụ thuộc vào cách mạng vô sản ở chính quốc.",
-      "Cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.",
-      "Cách mạng vô sản ở chính quốc phụ thuộc vào cách mạng thuộc địa."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Cách mạng giải phóng dân tộc cần chủ động, sáng tạo và có khả năng giành thắng lợi trước cách mạng vô sản ở chính quốc.\""
-  },
-  {
-    "question": "Theo tư tưởng Hồ Chí Minh, độc lập dân tộc bao gồm mấy nội dung cơ bản?",
-    "options": [
-      "5",
-      "3",
-      "4",
-      "2"
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"4\""
-  },
-  {
-    "question": "Theo Hồ Chí Minh, trong thời kỳ quá độ lên chủ nghĩa xã hội, chúng ta cần thực hiện những nhiệm vụ gì?",
-    "options": [
-      "Nhiệm vụ văn hóa.",
-      "Nhiệm vụ chính trị.",
-      "Nhiệm vụ chính trị, kinh tế, văn hóa và quan hệ xã hội.",
-      "Nhiệm vụ kinh tế."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Nhiệm vụ chính trị, kinh tế, văn hóa và quan hệ xã hội.\""
-  },
-  {
-    "question": "“Trong thế giới bây giờ chỉ có cách mệnh Nga là đã thành công và thành công đến nơi…”. Luận điểm này của Hồ Chí Minh khẳng định điều gì?",
-    "options": [
-      "Tính quần chúng của cách mạng vô sản.",
-      "Tính nhân văn của cách mạng vô sản.",
-      "Tính triệt để của cách mạng vô sản.",
-      "Tính lịch sử của cách mạng vô sản."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Tính triệt để của cách mạng vô sản.\""
-  },
-  {
-    "question": "Mục tiêu và con đường cách mạng Chí Minh đã lựa chọn là gì?",
-    "options": [
-      "Độc lập dân tộc.",
-      "Giải phóng dân tộc.",
-      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội.",
-      "Giải phóng giai cấp."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Độc lập dân tộc gắn liền với chủ nghĩa xã hội.\""
-  },
-  {
-    "question": "Theo quan điểm Hồ Chí Minh, mối quan hệ giữa độc lập dân tộc và chủ nghĩa xã hội được thể hiện như thế nào?",
-    "options": [
-      "Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội.",
-      "Chủ nghĩa xã hội là cơ sở để giành độc lập dân tộc.",
-      "Độc lập dân tộc là điều kiện đảm bảo cho quá trình xây dựng chủ nghĩa xã hội.",
-      "Độc lập dân tộc và chủ nghĩa xã hội là 2 phạm trù riêng biệt không liên quan đến nhau."
-    ],
-    "correctIndex": 0,
-    "explanation": "Đáp án chính xác: \"Độc lập dân tộc là cơ sở, tiền đề để tiến lên chủ nghĩa xã hội.\""
-  },
-  {
-    "question": "Hồ Chí Minh khẳng định: Chỉ có trong chế độ xã hội chủ nghĩa, con người mới được thực hiện điều gì?",
-    "options": [
-      "Thỏa mãn nhu cầu vật chất và nhu cầu tinh thần.",
-      "Có điều kiện để phát huy năng lực, trí tuệ của bản thân.",
-      "Có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách và sở trường riêng của mình.",
-      "Có điều kiện để thực hiện quyền làm chủ, được quyền sở hữu tư liệu sản xuất."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Có điều kiện để cải thiện đời sống riêng của mình, phát huy tính cách và sở trường riêng của mình.\""
-  },
-  {
-    "question": "“Công nông là gốc cách mạng, còn học trò, nhà buôn nhỏ, điền chủ nhỏ là bầu bạn cách mệnh công nông” được Hồ Chí minh đề cập đến điều gì?",
-    "options": [
-      "Mục tiêu của cách mạng.",
-      "Nhiệm vụ của cách mạng.",
-      "Lực lượng cách mạng.",
-      "Phương pháp cách mạng."
-    ],
-    "correctIndex": 2,
-    "explanation": "Đáp án chính xác: \"Lực lượng cách mạng.\""
-  },
-  {
     "question": "Quốc hội khóa I nước Việt Nam dân chủ cộng hòa họp phiên đầu tiên vào ngày bao nhiêu?",
     "options": [
       "03/02/1946",
@@ -2486,17 +2720,6 @@ const RAW_QUESTIONS_HCM_P2 = [
     "explanation": "Đáp án chính xác: \"Diễn văn đọc tại lễ kỷ niệm 30 năm ngày thành lập Đảng.\""
   },
   {
-    "question": "Theo quan điểm Hồ Chí Minh, chủ nghĩa xã hội thuộc giai đoạn phát triển nào của hình thái kinh tế - xã hội Cộng sản chủ nghĩa?",
-    "options": [
-      "Giai đoạn thấp.",
-      "Giai đoạn giữa.",
-      "Giai đoạn cao.",
-      "Giai đoạn trước."
-    ],
-    "correctIndex": 0,
-    "explanation": "Đáp án chính xác: \"Giai đoạn thấp.\""
-  },
-  {
     "question": "Theo quan điểm Hồ Chí Minh, có mấy nguyên tắc xây dựng chủ nghĩa xã hội trong thời kỳ quá độ?",
     "options": [
       "3",
@@ -2506,39 +2729,6 @@ const RAW_QUESTIONS_HCM_P2 = [
     ],
     "correctIndex": 1,
     "explanation": "Đáp án chính xác: \"4\""
-  },
-  {
-    "question": "Theo Hồ Chí Minh, đặc điểm nổi bật trong quan hệ xã hội của chủ nghĩa xã hội là gì?",
-    "options": [
-      "Đảm bảo sự công bằng, hợp lý trong các quan hệ xã hội.",
-      "Con người được thỏa mãn các nhu cầu xã hội.",
-      "Con người được thỏa mãn các nhu cầu văn hóa.",
-      "Đảm bảo đời sống vật chất được đầy đủ."
-    ],
-    "correctIndex": 0,
-    "explanation": "Đáp án chính xác: \"Đảm bảo sự công bằng, hợp lý trong các quan hệ xã hội.\""
-  },
-  {
-    "question": "Theo tư tưởng Hồ Chí Minh, nguyên tắc phân phối chủ yếu trong chủ nghĩa xã hội là gì?",
-    "options": [
-      "Làm ít, hưởng vừa đủ.",
-      "Phân phối bình quân cho tất cả mọi người.",
-      "Làm theo năng lực, hưởng theo nhu cầu.",
-      "Làm theo năng lực, hưởng theo lao động."
-    ],
-    "correctIndex": 3,
-    "explanation": "Đáp án chính xác: \"Làm theo năng lực, hưởng theo lao động.\""
-  },
-  {
-    "question": "“Bất kì đàn ông, đàn bà, bất kì người già, người trẻ, không chia tôn giáo, đảng phái, dân tộc. Hễ là người Việt Nam thì phải đứng lên đánh thực dân Pháp để cứu Tổ Quốc”. Luận điểm trên được trích trong tác phẩm nào của Hồ Chí Minh?",
-    "options": [
-      "Lời kêu gọi toàn quốc kháng chiến.",
-      "Bản án chế độ thực dân Pháp.",
-      "Đường Cách mệnh.",
-      "Tuyên ngôn độc lập."
-    ],
-    "correctIndex": 0,
-    "explanation": "Đáp án chính xác: \"Lời kêu gọi toàn quốc kháng chiến.\""
   },
   {
     "question": "Hồ Chí Minh khẳng định: Đảng cộng sản giống như:",
@@ -2594,10 +2784,32 @@ const RAW_QUESTIONS_HCM_P2 = [
     ],
     "correctIndex": 2,
     "explanation": "Đáp án chính xác: \"Xác định nguồn gốc ra đời của Đảng.\""
+  },
+  {
+    "question": "Trong bộ máy nhà nước Việt Nam mới, cơ chế phân công, phối hợp thi hành quyền lực giữa các cơ quan nào sau đây?",
+    "options": [
+      "Cơ quan Trung ương và cơ quan địa phương.",
+      "Đảng ủy, Ủy ban nhân dân và Mặt trận Tổ quốc.",
+      "Lập pháp, hành pháp và tư pháp.",
+      "Chính phủ, Viện kiểm sát và Quân đội."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Lập pháp, hành pháp và tư pháp.\" (Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp giữa các cơ quan trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp)."
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, Đảng Cộng sản Việt Nam là sản phẩm của sự kết hợp giữa các yếu tố nào?",
+    "options": [
+      "Chủ nghĩa Mác - Lênin với phong trào công nhân.",
+      "Chủ nghĩa Mác - Lênin với phong trào yêu nước và phong trào nông dân.",
+      "Phong trào công nhân với phong trào yêu nước.",
+      "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án chính xác: \"Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước.\""
   }
 ];
 
-const RAW_QUESTIONS_HCM_P3 = [
+const RAW_QUESTIONS_HCM_CH5 = [
   {
     "question": "Theo Hồ Chí Minh, lực lượng đoàn kết quốc tế bao gồm?",
     "options": [
@@ -2872,62 +3084,395 @@ const RAW_QUESTIONS_HCM_P3 = [
     ],
     "correctIndex": 0,
     "explanation": "Đáp án chính xác: \"V.I.Lênin.\""
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, có mấy phương thức xây dựng khối đại đoàn kết toàn dân tộc?",
+    "options": [
+      "2 phương thức.",
+      "3 phương thức.",
+      "4 phương thức.",
+      "5 phương thức."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"3 phương thức.\" (Gồm: Tuyên truyền giáo dục, tổ chức trong Mặt trận dân tộc thống nhất, và đoàn kết thông qua phong trào hành động cách mạng thực tiễn)."
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, cách mạng Việt Nam cần thực hiện đoàn kết quốc tế với những lực lượng nào sau đây?",
+    "options": [
+      "Phong trào cộng sản và công nhân quốc tế; Phong trào đấu tranh giải phóng dân tộc; Phong trào hòa bình, dân chủ thế giới.",
+      "Các nước tư bản phương Tây và các tổ chức liên minh quân sự.",
+      "Các quốc gia trong khu vực Đông Nam Á và các nước trung lập.",
+      "Giai cấp công nhân các nước chính quốc và các nghiệp đoàn tự do."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Phong trào cộng sản và công nhân quốc tế; Phong trào đấu tranh giải phóng dân tộc; Phong trào hòa bình, dân chủ thế giới.\""
+  },
+  {
+    "question": "Trong giai đoạn hiện nay, để xây dựng được khối đại đoàn kết dân tộc vững chắc, cần dựa trên nền tảng vững chắc nào?",
+    "options": [
+      "Khối liên minh giữa giai cấp công nhân và tầng lớp doanh nhân.",
+      "Khối đại đoàn kết toàn dân trên cơ sở tôn giáo và dân tộc thiểu số.",
+      "Khối liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+      "Tất cả các tầng lớp nhân dân tự do hợp tác bình đẳng."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Khối liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.\""
+  }
+];
+
+const RAW_QUESTIONS_HCM_CH6 = [
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, vai trò của con người được thể hiện như thế nào?",
+    "options": [
+      "Con người giữ vai trò trung tâm của sự phát triển xã hội.",
+      "Con người là lực lượng chính thúc đẩy sự phát triển xã hội.",
+      "Con người là chủ thể của sự phát triển.",
+      "Con người là mục tiêu, là động lực của sự phát triển."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án chính xác: \"Con người là mục tiêu, là động lực của sự phát triển.\" (Theo Hồ Chí Minh, mọi hoạt động cách mạng đều vì con người và do con người thực hiện)."
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, con người được hiểu như thế nào?",
+    "options": [
+      "Con người là thực thể mang tính xã hội.",
+      "Con người là do thượng đế sinh ra.",
+      "Con người là một chỉnh thể, thống nhất về trí lực, tâm lực, thể lực, đa dạng bởi mối quan hệ giữa cá nhân và xã hội.",
+      "Con người là một thực thể sinh học."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Con người là một chỉnh thể, thống nhất về trí lực, tâm lực, thể lực, đa dạng bởi mối quan hệ giữa cá nhân và xã hội.\""
+  },
+  {
+    "question": "Quan hệ giữa văn hóa với chính trị ở Việt Nam được thể hiện như thế nào?",
+    "options": [
+      "Mọi hoạt động của các tổ chức chính trị nằm ngoài hoạt động văn hóa.",
+      "Phát triển văn hóa quyết định đến giải phóng chính trị.",
+      "Giải phóng chính trị mở đường cho văn hóa phát triển.",
+      "Văn hóa và chính trị độc lập với nhau."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Giải phóng chính trị mở đường cho văn hóa phát triển.\" (Hồ Chí Minh chỉ rõ: Xã hội thế nào, văn hóa thế ấy. Muốn tiến hành xây dựng văn hóa mới thì trước hết phải giải phóng chính trị)."
+  },
+  {
+    "question": "Ba tính chất: “Dân tộc - Khoa học - Đại chúng” được Đảng ta nêu ra lần đầu tiên trong tác phẩm nào?",
+    "options": [
+      "Đề cương văn hóa Việt Nam (1943).",
+      "Văn kiện Đại hội lần thứ VIII của Đảng (1996).",
+      "Văn kiện Đại hội lần thứ VI của Đảng (1986).",
+      "Văn kiện Đại hội lần thứ VII của Đảng (1991)."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Đề cương văn hóa Việt Nam (1943).\" do Tổng Bí thư Trường Chinh soạn thảo."
+  },
+  {
+    "question": "Chọn phương án đúng theo tư tưởng Hồ Chí Minh về vị trí của văn hóa nghệ thuật:",
+    "options": [
+      "Văn hóa là lĩnh vực độc lập, không có tác động tới sự phát triển xã hội.",
+      "Văn hóa là một lĩnh vực nghệ thuật, nghệ sĩ phải phát huy khả năng sáng tạo.",
+      "Văn hóa là một mặt trận, nghệ sĩ là chiến sĩ.",
+      "Văn hóa thúc đẩy sự nghiệp giải phóng dân tộc."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Văn hóa là một mặt trận, nghệ sĩ là chiến sĩ.\" (Thư gửi các họa sĩ nhân dịp Triển lãm hội họa 1951)."
+  },
+  {
+    "question": "Hồ Chí Minh được tổ chức UNESCO ghi nhận danh hiệu nào sau đây tại Nghị quyết năm 1987?",
+    "options": [
+      "Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam.",
+      "Lãnh tụ vĩ đại của Việt Nam.",
+      "Lãnh tụ của các dân tộc thuộc địa.",
+      "Người cộng sản đầu tiên của Việt Nam."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Anh hùng giải phóng dân tộc, nhà văn hóa kiệt xuất của Việt Nam.\" (Nghị quyết Khóa họp 24 Đại hội đồng UNESCO tại Paris, 1987)."
+  },
+  {
+    "question": "Quan hệ giữa văn hóa với xã hội được thể hiện như thế nào theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      "Văn hóa đứng ngoài xã hội.",
+      "Văn hóa và xã hội độc lập với nhau.",
+      "Giải phóng xã hội tạo điều kiện cho văn hóa phát triển.",
+      "Sự phát triển xã hội phụ thuộc vào sự phát triển văn hóa."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Giải phóng xã hội tạo điều kiện cho văn hóa phát triển.\""
+  },
+  {
+    "question": "Vận dụng tư tưởng Hồ Chí Minh trong xây dựng và phát triển văn hóa, con người hiện nay, Đảng ta xác định xây dựng nền văn hóa Việt Nam như thế nào?",
+    "options": [
+      "Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.",
+      "Nền văn hóa mang tính đại chúng.",
+      "Nền văn hóa mang bản sắc dân tộc.",
+      "Nền văn hóa mang tính dân tộc và khoa học."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Nền văn hóa tiên tiến, đậm đà bản sắc dân tộc.\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, tình yêu thương con người được xây dựng trên lập trường của giai cấp nào?",
+    "options": [
+      "Giai cấp công nhân và giai cấp nông dân.",
+      "Giai cấp nông dân.",
+      "Tầng lớp trí thức.",
+      "Giai cấp công nhân."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án chính xác: \"Giai cấp công nhân.\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, phẩm chất yêu thương con người được thể hiện với những đối tượng nào?",
+    "options": [
+      "Yêu thương những người nghèo khổ, bị mất nhân quyền, những người bị bóc lột không phân biệt màu da, dân tộc.",
+      "Yêu thương những người già không nơi nương tựa.",
+      "Yêu thương những người nông dân Việt Nam.",
+      "Yêu thương giai cấp công nhân."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Yêu thương những người nghèo khổ, bị mất nhân quyền, những người bị bóc lột không phân biệt màu da, dân tộc.\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, đối với các dân tộc Phương Đông, một tấm gương trong tu dưỡng đạo đức có ý nghĩa như thế nào?",
+    "options": [
+      "Bằng một trăm bài diễn văn tuyên truyền.",
+      "Bằng mười bài diễn văn tuyên truyền.",
+      "Hơn một trăm bài diễn văn tuyên truyền.",
+      "Bằng năm mươi bài diễn văn tuyên truyền."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Hơn một trăm bài diễn văn tuyên truyền.\" (Hồ Chí Minh: \"Một tấm gương sống còn có giá trị hơn một trăm bài diễn văn tuyên truyền\")."
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, chữ \"Kiệm\" được hiểu như thế nào?",
+    "options": [
+      "Tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân mình.",
+      "Có ý thức trong việc sử dụng tài sản của nhà nước.",
+      "Tiết kiệm sức lao động, không nên làm những việc nặng nhọc.",
+      "Tiết kiệm tiền của, để dành tiền của bản thân không nên tiêu xài."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Tiết kiệm sức lao động, tiết kiệm thì giờ, tiết kiệm tiền của của dân, của nước, của bản thân mình.\""
+  },
+  {
+    "question": "Cho biết vai trò của tác phẩm văn nghệ trong lĩnh vực văn hóa văn nghệ theo tư tưởng Hồ Chí Minh?",
+    "options": [
+      "Là cơ sở để đánh giá tài năng của người nghệ sỹ.",
+      "Là món ăn tinh thần của mọi người trong cuộc sống.",
+      "Là vũ khí sắc bén trong đấu tranh cách mạng, xây dựng xã hội mới, con người mới.",
+      "Kết tinh trí tuệ, tâm hồn của văn nghệ sĩ."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Là vũ khí sắc bén trong đấu tranh cách mạng, xây dựng xã hội mới, con người mới.\""
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, việc xây dựng con người được xác định như thế nào?",
+    "options": [
+      "Vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược.",
+      "Là nhiệm vụ hàng đầu của cách mạng Việt Nam.",
+      "Có ý nghĩa sách lược.",
+      "Có ý nghĩa quan trọng trong công cuộc giải phóng dân tộc, xóa bỏ ách áp bức, bóc lột."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Vừa cấp bách vừa lâu dài, có ý nghĩa chiến lược.\" (\"Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người\")."
+  },
+  {
+    "question": "“Hết lòng hết sức phục vụ nhân dân. Phải yêu kính nhân dân. Phải thật sự tôn trọng quyền làm chủ của nhân dân. Tuyệt đối không được lên mặt “quan cách mạng” ra lệnh, ra oai”. Luận điểm trên tư tưởng Hồ Chí Minh đề cập đến nội dung nào trong những chuẩn mực đạo đức cách mạng?",
+    "options": [
+      "Trung với nước.",
+      "Hiếu với dân.",
+      "Yêu thương con người.",
+      "Cần, kiệm, liêm, chính, chí công vô tư."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"Hiếu với dân.\""
+  },
+  {
+    "question": "Theo Hồ Chí Minh, để xây dựng nền đạo đức mới, cần có sự kết hợp giữa những yếu tố nào sau đây?",
+    "options": [
+      "Kết hợp giữa xây dựng kinh tế và xây dựng văn hóa.",
+      "Kết hợp giữa đạo đức cũ và đạo đức mới.",
+      "Kết hợp giữa xây và chống.",
+      "Kết hợp tuyên truyền và nêu gương."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Kết hợp giữa xây và chống.\" (Xây dựng các phẩm chất tốt đẹp gắn liền với kiên quyết chống các biểu hiện phi đạo đức, thoái hóa biến chất)."
+  },
+  {
+    "question": "“Quan sơn muôn dặm một nhà. Bốn phương vô sản đều là anh em”. Câu thơ trên của Hồ Chí Minh có ý nghĩa như thế nào?",
+    "options": [
+      "Tình yêu thương với những người cùng khổ.",
+      "Đoàn kết quốc tế theo tinh thần quốc tế trong sáng.",
+      "Chủ nghĩa yêu nước chân chính của dân tộc Việt Nam.",
+      "Phê phán chủ nghĩa đế quốc, thực dân."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"Đoàn kết quốc tế theo tinh thần quốc tế trong sáng.\""
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, động lực của văn hóa chính trị được thể hiện như thế nào?",
+    "options": [
+      "Soi đường cho quốc dân đi, lãnh đạo quốc dân để thực hiện độc lập tự chủ, tự cường.",
+      "Nâng cao lòng yêu nước, lý tưởng cách mạng, sự lạc quan, ý chí quyết tâm và niềm tin vào thắng lợi cuối cùng của cách mạng.",
+      "Nâng cao dân trí, góp phần hiểu biết quy luật phát triển của xã hội.",
+      "Bảo dân chủ, trật tự, kỷ cương, phép nước."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Soi đường cho quốc dân đi, lãnh đạo quốc dân để thực hiện độc lập tự chủ, tự cường.\""
+  },
+  {
+    "question": "“Người cán bộ cách mạng phải có đạo đức cách mạng… Mọi việc thành hay là bại, chủ chốt là do cán bộ cách mạng có thấm nhuần đạo đức, hay là không”. Luận điểm trên của Hồ Chí Minh được trích trong tác phẩm nào?",
+    "options": [
+      "Người cán bộ cách mạng.",
+      "Thường thức chính trị.",
+      "Sửa đổi lối làm việc.",
+      "Đạo đức cách mạng."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"Sửa đổi lối làm việc.\" (Tháng 10/1947, Chủ tịch Hồ Chí Minh viết tác phẩm Sửa đổi lối làm việc dưới bút danh X.Y.Z, nhấn mạnh vai trò cốt tử của đạo đức cán bộ cách mạng)."
+  },
+  {
+    "question": "Nói về vai trò của đạo đức, Hồ Chí Minh viết: “Trước mặt quần chúng, không phải ta cứ viết lên trán chữ “cộng sản” mà ta được họ yêu mến. Quần chúng chỉ quý mến những người có tư cách đạo đức”. Luận điểm trên được Người viết trong tác phẩm nào sau đây?",
+    "options": [
+      "Thực hành tiết kiệm, chống tham ô lãng phí, chống bệnh quan liêu.",
+      "Cần tẩy sạch bệnh quan liêu mệnh lệnh.",
+      "Tinh thần trách nhiệm.",
+      "Bài nói trong buổi bế mạc Hội nghị cán bộ của Đảng lần thứ sáu."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án chính xác: \"Bài nói trong buổi bế mạc Hội nghị cán bộ của Đảng lần thứ sáu.\" (Ngày 18/1/1949)."
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, có mấy nguyên tắc cơ bản trong tu dưỡng, rèn luyện đạo đức cách mạng?",
+    "options": [
+      "2 nguyên tắc.",
+      "3 nguyên tắc.",
+      "4 nguyên tắc.",
+      "5 nguyên tắc."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"3 nguyên tắc.\" (Bao gồm: 1. Nói đi đôi với làm, phải nêu gương về đạo đức; 2. Xây đi đôi với chống; 3. Phải tu dưỡng đạo đức suốt đời)."
+  },
+  {
+    "question": "Theo tư tưởng Hồ Chí Minh, xây dựng con người mới toàn diện cần chú ý trên mấy nội dung cơ bản?",
+    "options": [
+      "2 nội dung.",
+      "3 nội dung.",
+      "4 nội dung.",
+      "5 nội dung."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án chính xác: \"4 nội dung.\" (Gồm: Về tư tưởng lý tưởng; Về đạo đức lối sống; Về trình độ học vấn trí tuệ nghề nghiệp; Về thể chất thể lực và tác phong)."
+  },
+  {
+    "question": "Định nghĩa về Văn hóa của Hồ Chí Minh: “Vì lẽ sinh tồn cũng như mục đích của cuộc sống, loài người mới sáng tạo và phát minh ra ngôn ngữ, chữ viết, đạo đức, pháp luật, khoa học, tôn giáo, văn học, nghệ thuật, những công cụ cho sinh hoạt hằng ngày về ăn, mặc, ở và các phương thức sử dụng. Toàn bộ những sáng tạo và phát minh đó tức là văn hóa” được Người viết vào thời gian nào?",
+    "options": [
+      "Tháng 8/1943 trong tập Nhật ký trong tù.",
+      "Tháng 9/1945 sau Tuyên ngôn Độc lập.",
+      "Năm 1925 trong Bản án chế độ thực dân Pháp.",
+      "Năm 1946 tại Hội nghị Văn hóa toàn quốc lần thứ nhất."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Tháng 8/1943 trong tập Nhật ký trong tù.\" (Mục số 463 trong sổ tay ghi chép cuối tập thơ ngục)."
+  },
+  {
+    "question": "Theo Hồ Chí Minh, đạo đức là gì đối với người cách mạng?",
+    "options": [
+      "Là yếu tố bổ trợ sau khi đã có tài năng xuất chúng.",
+      "Là cái gốc, là nền tảng, giống như gốc của cây, nguồn của sông.",
+      "Là phương tiện để xây dựng uy tín cá nhân với quần chúng.",
+      "Là chuẩn mực bất biến của chế độ phong kiến xưa để lại."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án chính xác: \"Là cái gốc, là nền tảng, giống như gốc của cây, nguồn của sông.\" (\"Cũng như sông thì có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân\")."
+  },
+  {
+    "question": "Bốn chuẩn mực đạo đức cách mạng cơ bản của con người Việt Nam trong thời đại mới theo tư tưởng Hồ Chí Minh bao gồm những nội dung nào?",
+    "options": [
+      "Trung với nước, hiếu với dân; Cần, kiệm, liêm, chính, chí công vô tư; Yêu thương con người; Tinh thần quốc tế trong sáng.",
+      "Tam tòng tứ đức; Nhân, nghĩa, lễ, trí, tín; Tu thân tề gia.",
+      "Trung thành tuyệt đối; Khiêm tốn cầu tiến; Yêu gia đình; Yêu hòa bình.",
+      "Độc lập tự chủ; Tự do bình đẳng; Bác ái nhân đạo; Tinh thần hiệp nghĩa."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án chính xác: \"Trung với nước, hiếu với dân; Cần, kiệm, liêm, chính, chí công vô tư; Yêu thương con người; Tinh thần quốc tế trong sáng.\""
   }
 ];
 
 const ALL_HOCHIMINH_QUESTIONS = [
-  ...RAW_QUESTIONS_HCM_P1,
-  ...RAW_QUESTIONS_HCM_P2,
-  ...RAW_QUESTIONS_HCM_P3
+  ...RAW_QUESTIONS_HCM_CH1,
+  ...RAW_QUESTIONS_HCM_CH2,
+  ...RAW_QUESTIONS_HCM_CH3,
+  ...RAW_QUESTIONS_HCM_CH4,
+  ...RAW_QUESTIONS_HCM_CH5,
+  ...RAW_QUESTIONS_HCM_CH6
 ];
 
 const EXAMS_DATA_HOCHIMINH = {
   1: {
     id: 1,
     code: "HCM-FULL",
-    title: "Đề Thi 01 - Đề Tổng Hợp Toàn Diện (Full 113 Câu)",
-    description: "Bộ đề trọn vẹn 113 câu hỏi trắc nghiệm bao quát toàn bộ 3 phần ôn tập môn Tư tưởng Hồ Chí Minh.",
+    title: "Đề Thi 01 - Đề Tổng Hợp Toàn Diện (Full 145 Câu - 6 Chương)",
+    description: "Bộ đề trọn vẹn 145 câu hỏi trắc nghiệm bao quát toàn bộ 6 chương giáo trình môn Tư tưởng Hồ Chí Minh (Phenikaa).",
     timePerQuestion: 25,
     questions: formatQuestionList(ALL_HOCHIMINH_QUESTIONS, "Câu")
   },
   2: {
     id: 2,
-    code: "HCM-P1",
-    title: "Đề Thi 02 - Phần 1: Khái Niệm, Cơ Sở & Quá Trình Hình Thành (36 Câu)",
-    description: "Khái niệm tư tưởng HCM, phương pháp luận, cơ sở thực tiễn - lý luận và 5 thời kỳ hình thành, phát triển tư tưởng.",
+    code: "HCM-CH1",
+    title: "Đề Thi 02 - Chương 1: Khái Niệm, Đối Tượng & Phương Pháp (16 Câu)",
+    description: "Khái niệm tư tưởng HCM, đối tượng nghiên cứu, 3 phương pháp nghiên cứu và ý nghĩa học tập đối với sinh viên.",
     timePerQuestion: 25,
-    questions: formatQuestionList(RAW_QUESTIONS_HCM_P1, "P1")
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH1, "C1")
   },
   3: {
     id: 3,
-    code: "HCM-P2",
-    title: "Đề Thi 03 - Phần 2: Độc Lập Dân Tộc, CNXH, Đảng & Nhà Nước (48 Câu)",
-    description: "Cách mạng giải phóng dân tộc, CNXH và thời kỳ quá độ, tư tưởng về Đảng Cộng sản Việt Nam và Nhà nước của dân, do dân, vì dân.",
+    code: "HCM-CH2",
+    title: "Đề Thi 03 - Chương 2: Cơ Sở & Quá Trình Hình Thành Phát Triển (22 Câu)",
+    description: "Cơ sở thực tiễn và lý luận, nhân tố chủ quan, 5 thời kỳ hình thành phát triển và ý nghĩa lịch sử của tư tưởng.",
     timePerQuestion: 25,
-    questions: formatQuestionList(RAW_QUESTIONS_HCM_P2, "P2")
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH2, "C2")
   },
   4: {
     id: 4,
-    code: "HCM-P3",
-    title: "Đề Thi 04 - Phần 3: Đại Đoàn Kết Dân Tộc & Đoàn Kết Quốc Tế (25 Câu)",
-    description: "Chiến lược đại đoàn kết toàn dân tộc, Mặt trận dân tộc thống nhất, đoàn kết quốc tế và phương châm ngoại giao Hồ Chí Minh.",
+    code: "HCM-CH3",
+    title: "Đề Thi 04 - Chương 3: Độc Lập Dân Tộc & Chủ Nghĩa Xã Hội (27 Câu)",
+    description: "Con đường cách mạng vô sản, tính chủ động của cách mạng thuộc địa, bản chất và động lực của CNXH, thời kỳ quá độ.",
     timePerQuestion: 25,
-    questions: formatQuestionList(RAW_QUESTIONS_HCM_P3, "P3")
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH3, "C3")
   },
   5: {
     id: 5,
+    code: "HCM-CH4",
+    title: "Đề Thi 05 - Chương 4: Đảng Cộng Sản VN & Nhà Nước Của Dân (27 Câu)",
+    description: "Quy luật ra đời của Đảng, các nguyên tắc xây dựng Đảng, Nhà nước pháp quyền của dân, do dân, vì dân và phòng chống giặc nội xâm.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH4, "C4")
+  },
+  6: {
+    id: 6,
+    code: "HCM-CH5",
+    title: "Đề Thi 06 - Chương 5: Đại Đoàn Kết Dân Tộc & Đoàn Kết Quốc Tế (28 Câu)",
+    description: "Chiến lược đại đoàn kết, Mặt trận dân tộc thống nhất, liên minh công - nông - trí, đoàn kết quốc tế và nguyên tắc tự lực tự cường.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH5, "C5")
+  },
+  7: {
+    id: 7,
+    code: "HCM-CH6",
+    title: "Đề Thi 07 - Chương 6: Văn Hóa, Đạo Đức & Xây Dựng Con Người (25 Câu)",
+    description: "Định nghĩa văn hóa, tính chất Dân tộc - Khoa học - Đại chúng, 4 chuẩn mực đạo đức, 3 nguyên tắc tu dưỡng, xây dựng con người mới toàn diện.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_HCM_CH6, "C6")
+  },
+  8: {
+    id: 8,
     code: "HCM-VIP",
-    title: "Đề Thi 05 - Thi Thử Cuối Kỳ Chuẩn (113 Câu Xáo Trộn)",
-    description: "Đề thi thử cuối kỳ chuẩn hóa bao quát toàn bộ ngân hàng câu hỏi giúp phản xạ nhanh và ghi nhớ vững chắc 100%.",
+    title: "Đề Thi 08 - Thi Thử Cuối Kỳ Chuẩn Điểm Cao (145 Câu Xáo Trộn)",
+    description: "Đề thi thử cuối kỳ chuẩn hóa xáo trộn ngẫu nhiên toàn bộ ngân hàng câu hỏi giúp phản xạ nhanh và ghi nhớ vững chắc 100%.",
     timePerQuestion: 25,
     questions: formatQuestionList(ALL_HOCHIMINH_QUESTIONS, "Đề Thi")
   }
 };
-
-// =========================================================
-// REGISTRY HỆ THỐNG ĐA MÔN HỌC
-// =========================================================
-
 
 
 // =========================================================
@@ -4217,22 +4762,28 @@ const SUBJECTS_DATA = {
     badgeText: 'Học Phần: Tư Tưởng Hồ Chí Minh',
     heroTitle: 'Ôn Luyện Đề Thi',
     heroSubtitle: 'Tư Tưởng Hồ Chí Minh',
-    heroDesc: 'Trọn bộ 113 câu hỏi trắc nghiệm trọng tâm bao quát 3 phần: Cơ sở hình thành & phát triển, Độc lập dân tộc & CNXH, Đảng & Nhà nước, Đại đoàn kết dân tộc và quốc tế.',
+    heroDesc: 'Trọn bộ 145 câu hỏi trắc nghiệm trọng tâm bao quát 6 chương chuẩn Phenikaa: Khái niệm & phương pháp, Cơ sở hình thành, Độc lập dân tộc & CNXH, Đảng & Nhà nước, Đại đoàn kết, Văn hóa & Đạo đức con người.',
     theoryTitle: 'Cẩm Nang Lý Thuyết Tư Tưởng Hồ Chí Minh',
-    theoryDesc: 'Tóm tắt cốt lõi 3 phần học phần Tư Tưởng Hồ Chí Minh giúp ghi nhớ nhanh và nắm vững hệ thống quan điểm',
-    theorySearchPlaceholder: 'Tìm kiếm luận điểm, mốc thời gian, tác phẩm, văn kiện Đại hội (Đại hội VII, Đại hội IX, 1911, Bản án chế độ...)...',
-    theoryBannerTitle: 'Cẩm Nang Lý Thuyết 3 Phần',
-    theoryBannerDesc: 'Khái niệm & cơ sở hình thành, Độc lập dân tộc & CNXH, Đảng & Nhà nước, Đại đoàn kết dân tộc & Đoàn kết quốc tế.',
+    theoryDesc: 'Tóm tắt cốt lõi 6 chương học phần Tư Tưởng Hồ Chí Minh giúp ghi nhớ nhanh và nắm vững hệ thống quan điểm',
+    theorySearchPlaceholder: 'Tìm kiếm luận điểm, mốc thời gian, tác phẩm, văn kiện Đại hội (Đại hội VII, Đại hội IX, 1911, Sửa đổi lối làm việc...)...',
+    theoryBannerTitle: 'Cẩm Nang Lý Thuyết 6 Chương Toàn Diện',
+    theoryBannerDesc: 'Khái niệm & đối tượng, Cơ sở & quá trình hình thành, Độc lập dân tộc & CNXH, Đảng & Nhà nước, Đại đoàn kết dân tộc, Văn hóa đạo đức con người.',
     theoryData: THEORY_DATA_HOCHIMINH,
     chapters: [
-      { id: 1, name: 'Phần 1: Khái niệm, Cơ sở & Quá trình hình thành', label: 'Phần 1', icon: 'fa-solid fa-landmark' },
-      { id: 2, name: 'Phần 2: Độc lập dân tộc, CNXH, Đảng & Nhà nước', label: 'Phần 2', icon: 'fa-solid fa-flag' },
-      { id: 3, name: 'Phần 3: Đại đoàn kết toàn dân tộc & Đoàn kết quốc tế', label: 'Phần 3', icon: 'fa-solid fa-users' }
+      { id: 1, name: 'Chương 1: Khái niệm, đối tượng, phương pháp & ý nghĩa', label: 'Chương 1', icon: 'fa-solid fa-landmark' },
+      { id: 2, name: 'Chương 2: Cơ sở, quá trình hình thành & phát triển', label: 'Chương 2', icon: 'fa-solid fa-seedling' },
+      { id: 3, name: 'Chương 3: Độc lập dân tộc & Chủ nghĩa xã hội', label: 'Chương 3', icon: 'fa-solid fa-flag' },
+      { id: 4, name: 'Chương 4: Đảng Cộng sản VN & Nhà nước của nhân dân', label: 'Chương 4', icon: 'fa-solid fa-landmark-dome' },
+      { id: 5, name: 'Chương 5: Đại đoàn kết toàn dân tộc & Đoàn kết quốc tế', label: 'Chương 5', icon: 'fa-solid fa-users' },
+      { id: 6, name: 'Chương 6: Văn hóa, đạo đức & Xây dựng con người', label: 'Chương 6', icon: 'fa-solid fa-heart' }
     ],
     rawQuestions: {
-      1: RAW_QUESTIONS_HCM_P1,
-      2: RAW_QUESTIONS_HCM_P2,
-      3: RAW_QUESTIONS_HCM_P3
+      1: RAW_QUESTIONS_HCM_CH1,
+      2: RAW_QUESTIONS_HCM_CH2,
+      3: RAW_QUESTIONS_HCM_CH3,
+      4: RAW_QUESTIONS_HCM_CH4,
+      5: RAW_QUESTIONS_HCM_CH5,
+      6: RAW_QUESTIONS_HCM_CH6
     },
     allQuestions: ALL_HOCHIMINH_QUESTIONS,
     exams: EXAMS_DATA_HOCHIMINH,
