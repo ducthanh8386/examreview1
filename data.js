@@ -3688,6 +3688,121 @@ const THEORY_DATA_CNXHKH = [
         </ul>
       </div>
     `
+  },
+  {
+    chapter: 5,
+    title: "Chương 5. Cơ Cấu Xã Hội – Giai Cấp & Liên Minh Giai Cấp, Tầng Lớp",
+    icon: "fa-solid fa-users-between-lines",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Cơ Cấu Xã Hội & Cơ Cấu Xã Hội – Giai Cấp</h3>
+        <ul>
+          <li><strong>Cơ cấu xã hội:</strong> Là tổng thể những quan hệ xã hội, cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.</li>
+          <li><strong>Cơ cấu xã hội – giai cấp:</strong> Là tổng thể các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị – xã hội… giữa các giai cấp, tầng lớp đó.</li>
+          <li><strong>Vị trí trung tâm:</strong> Cơ cấu xã hội – giai cấp đứng ở vị trí trung tâm, chi phối các loại hình cơ cấu xã hội khác vì liên quan đến các đảng phái chính trị và nhà nước, đến quyền sở hữu tư liệu sản xuất, tổ chức lao động, phân phối thu nhập…</li>
+          <li><strong>Yếu tố quyết định sự biến đổi:</strong> <em>Cơ cấu kinh tế</em> có ý nghĩa quyết định đến sự biến đổi của cơ cấu xã hội – giai cấp.</li>
+          <li><strong>Xu hướng biến đổi trong mối quan hệ:</strong> Vừa đấu tranh vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau.</li>
+        </ul>
+
+        <h3>2. Cơ Cấu Xã Hội – Giai Cấp Ở Việt Nam Trong Thời Kỳ Quá Độ</h3>
+        <ul>
+          <li><strong>Giai cấp công nhân:</strong> Giữ vai trò lãnh đạo thông qua Đảng Cộng sản Việt Nam.</li>
+          <li><strong>Giai cấp nông dân:</strong> Có xu hướng <em>chuyển sang sản xuất hàng hóa</em>.</li>
+          <li><strong>Đội ngũ trí thức:</strong> Là <em>lực lượng lao động sáng tạo đặc biệt quan trọng</em>.</li>
+          <li><strong>Đội ngũ doanh nhân:</strong> Là <em>sản phẩm của thời kỳ đổi mới ở Việt Nam</em>. Đại hội XIII khẳng định phát triển đội ngũ doanh nhân lớn mạnh về số lượng và chất lượng, có tinh thần cống hiến cho dân tộc, chuẩn mực văn hóa, đạo đức tiến bộ và trình độ quản trị, kinh doanh giỏi.</li>
+        </ul>
+
+        <h3>3. Liên Minh Giai Cấp, Tầng Lớp & Đại Đoàn Kết Dân Tộc</h3>
+        <div class="formula-box">
+          <ul>
+            <li><strong>Nguyên nhân liên minh Công – Nông – Trí:</strong> Xuất phát từ <em>đòi hỏi khách quan</em> của cả công nhân, nông dân và trí thức.</li>
+            <li><strong>Luận điểm V.I. Lênin:</strong> <em>“Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại”</em>.</li>
+            <li><strong>Nội dung chính trị của liên minh:</strong> Giữ vững vai trò lãnh đạo của Đảng Cộng sản; giữ lập trường chính trị – tư tưởng của giai cấp công nhân; xây dựng và từng bước hoàn thiện nền dân chủ xã hội chủ nghĩa (không bao gồm xây dựng quan hệ sản xuất mới XHCN – vốn thuộc nội dung kinh tế).</li>
+            <li><strong>Đại hội XII khẳng định:</strong> Đại đoàn kết dân tộc là đường lối chiến lược của cách mạng Việt Nam trên nền tảng liên minh công nhân – nông dân – trí thức do Đảng lãnh đạo.</li>
+            <li><strong>Quan điểm Hồ Chí Minh:</strong> Khối đại đoàn kết dân tộc được thể hiện qua <em>Mặt trận dân tộc thống nhất</em>.</li>
+            <li><strong>5 Phương hướng cơ bản:</strong> Xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên CNXH ở Việt Nam.</li>
+          </ul>
+        </div>
+      </div>
+    `
+  },
+  {
+    chapter: 6,
+    title: "Chương 6. Vấn Đề Dân Tộc & Tôn Giáo Trong Thời Kỳ Quá Độ Lên CNXH",
+    icon: "fa-solid fa-earth-asia",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Dân Tộc & Cương Lĩnh Dân Tộc Của Chủ Nghĩa Mác – Lênin</h3>
+        <ul>
+          <li><strong>Khái niệm dân tộc:</strong> Là một hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, chính trị, văn hóa, ngôn ngữ…</li>
+          <li><strong>Thị tộc:</strong> Là hình thức cộng đồng người xuất hiện trong thời đại <em>Công xã nguyên thủy</em>.</li>
+          <li><strong>Hai xu hướng khách quan của sự phát triển dân tộc:</strong>
+            <ol>
+              <li>Các cộng đồng dân cư muốn tách ra để thành lập cộng đồng quốc gia dân tộc độc lập.</li>
+              <li>Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.</li>
+            </ol>
+          </li>
+          <li><strong>Cương lĩnh dân tộc (3 nội dung):</strong> (1) Các dân tộc hoàn toàn bình đẳng; (2) Các dân tộc được quyền tự quyết; (3) Liên hiệp công nhân các dân tộc lại.</li>
+          <li><strong>Quyền bình đẳng dân tộc:</strong> Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau trên tất cả các lĩnh vực của đời sống xã hội, không dân tộc nào được giữ đặc quyền, đặc lợi về kinh tế, chính trị, văn hóa.</li>
+          <li><strong>Việt Nam:</strong> Có <em>54 dân tộc</em> cùng nhau chung sống.</li>
+          <li><strong>Tác phẩm bước ngoặt với Hồ Chí Minh:</strong> <em>“Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa”</em> (V.I.Lênin). Hồ Chí Minh khẳng định: <em>“Chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới khỏi ách nô lệ.”</em></li>
+        </ul>
+
+        <h3>2. Tôn Giáo & Quan Điểm Giải Quyết Vấn Đề Tôn Giáo</h3>
+        <div class="formula-box">
+          <ul>
+            <li><strong>Bản chất tôn giáo:</strong> Là một hiện tượng xã hội – văn hóa do con người sáng tạo ra.</li>
+            <li><strong>3 Nguồn gốc ra đời:</strong> Nguồn gốc tự nhiên, kinh tế - xã hội (từ sự bất lực của con người trước các lực lượng tự nhiên và xã hội); nguồn gốc nhận thức; nguồn gốc tâm lý.</li>
+            <li><strong>Quan điểm giải quyết vấn đề tôn giáo:</strong> Phải dựa trên <em>quan điểm lịch sử – cụ thể</em>.</li>
+          </ul>
+        </div>
+
+        <h3>3. Đặc Điểm Tôn Giáo & Quan Hệ Dân Tộc – Tôn Giáo Ở Việt Nam</h3>
+        <ul>
+          <li><strong>Đặc điểm tôn giáo ở Việt Nam:</strong> Việt Nam là quốc gia có nhiều tôn giáo, tín đồ, phần lớn là nhân dân lao động, có lòng yêu nước.</li>
+          <li><strong>Yếu tố chi phối mạnh mẽ:</strong> Quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của <em>tín ngưỡng truyền thống</em>.</li>
+          <li><strong>Định hướng của Đảng:</strong> Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo là <em>vấn đề chiến lược, cơ bản, lâu dài và cấp bách</em> của cách mạng Việt Nam.</li>
+        </ul>
+      </div>
+    `
+  },
+  {
+    chapter: 7,
+    title: "Chương 7. Vấn Đề Gia Đình Trong Thời Kỳ Quá Độ Lên CNXH",
+    icon: "fa-solid fa-house-chimney-user",
+    content: String.raw`
+      <div class="theory-section">
+        <h3>1. Khái Niệm, Vị Trí & Chức Năng Cơ Bản Của Gia Đình</h3>
+        <ul>
+          <li><strong>Vị trí của gia đình:</strong> Gia đình là <em>tế bào của xã hội</em>. Hồ Chí Minh khẳng định: <em>“Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội là gia đình”</em>.</li>
+          <li><strong>Sự tác động của gia đình đến xã hội:</strong> Phụ thuộc vào bản chất của từng chế độ xã hội; đường lối chính sách của giai cấp cầm quyền; mô hình, kết cấu, đặc điểm của mỗi gia đình trong lịch sử.</li>
+          <li><strong>Yếu tố quyết định sự thay thế các hình thức gia đình trong lịch sử:</strong> <em>Yếu tố kinh tế</em>.</li>
+          <li><strong>4 Chức năng cơ bản của gia đình:</strong>
+            <ol>
+              <li><em>Chức năng tái sản xuất ra con người:</em> Là chức năng đặc thù của gia đình (đáp ứng nhu cầu sức lao động và duy trì sự trường tồn của xã hội; đặc thù mà các đơn vị kinh tế khác không có được).</li>
+              <li><em>Chức năng nuôi dưỡng, giáo dục.</em></li>
+              <li><em>Chức năng kinh tế và tổ chức tiêu dùng.</em></li>
+              <li><em>Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình:</em> Thỏa mãn nhu cầu tình cảm, văn hóa, tinh thần; đảm bảo cân bằng tâm lý, bảo vệ, chăm sóc sức khỏe cho các thành viên.</li>
+            </ol>
+          </li>
+        </ul>
+
+        <h3>2. Cơ Sở Xây Dựng Gia Đình Trong Thời Kỳ Quá Độ Lên CNXH</h3>
+        <div class="formula-box">
+          <ul>
+            <li><strong>4 Cơ sở xây dựng gia đình:</strong> Cơ sở kinh tế – xã hội; cơ sở chính trị – xã hội; cơ sở văn hóa; chế độ hôn nhân tiến bộ.</li>
+            <li><strong>Hôn nhân tiến bộ:</strong> Xây dựng trên cơ sở <em>hôn nhân một vợ một chồng, vợ chồng bình đẳng</em>.</li>
+            <li><strong>Ph. Ăngghen & Tác phẩm kinh điển:</strong> <em>“Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước”</em>. Ông chỉ rõ: xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ tình trạng bất bình đẳng nam nữ, là cơ sở để xây dựng gia đình mới.</li>
+          </ul>
+        </div>
+
+        <h3>3. Biến Đổi & Phương Hướng Xây Dựng Gia Đình Việt Nam Hiện Nay</h3>
+        <ul>
+          <li><strong>Xu hướng biến đổi chức năng tái sản xuất ra con người:</strong> Giảm số con và giảm nhu cầu nhất thiết phải có con trai.</li>
+          <li><strong>Phương hướng xây dựng gia đình Việt Nam hiện nay:</strong> Đẩy mạnh phát triển kinh tế – xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình; kế thừa giá trị truyền thống và tiếp thu tiến bộ nhân loại; phát triển phong trào xây dựng gia đình văn hóa.</li>
+        </ul>
+      </div>
+    `
   }
 ];
 
@@ -4650,20 +4765,527 @@ const RAW_QUESTIONS_CNXHKH_CH4 = [
   }
 ];
 
+const RAW_QUESTIONS_CNXHKH_CH5 = [
+  {
+    "question": "Yếu tố nào có ý nghĩa quyết định đến sự biến đổi của cơ cấu xã hội – giai cấp?",
+    "options": [
+      "Cơ cấu chính trị.",
+      "Cơ cấu văn hóa.",
+      "Cơ cấu kinh tế.",
+      "Cơ cấu xã hội."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Cơ cấu kinh tế.."
+  },
+  {
+    "question": "Cơ cấu xã hội – giai cấp là gì?",
+    "options": [
+      "Tổng thể những giai cấp, tầng lớp xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.",
+      "Là tổng thể các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị – xã hội… giữa các giai cấp, tầng lớp đó.",
+      "Tổng thể những quan hệ xã hội, cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.",
+      "Tổng thể những tổ chức chính trị – xã hội, cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Là tổng thể các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị – xã hội… giữa các giai cấp, tầng lớp đó.."
+  },
+  {
+    "question": "Liên minh giữa giai cấp công nhân với giai cấp nông dân và tầng lớp trí thức xuất phát từ lý do nào sau đây?",
+    "options": [
+      "Do mong muốn của công nhân.",
+      "Do đòi hỏi khách quan của cả công nhân, nông dân và trí thức.",
+      "Yêu cầu của trí thức.",
+      "Yêu cầu của nông dân."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Do đòi hỏi khách quan của cả công nhân, nông dân và trí thức.."
+  },
+  {
+    "question": "Cơ cấu xã hội – giai cấp biến đổi trong mối quan hệ như thế nào?",
+    "options": [
+      "Hoàn toàn hợp tác với nhau.",
+      "Hoàn toàn mâu thuẫn với nhau.",
+      "Đấu tranh với nhau để giành lợi ích tuyệt đối cho mỗi giai cấp.",
+      "Vừa đấu tranh vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Vừa đấu tranh vừa liên minh, từng bước xóa bỏ bất bình đẳng xã hội dẫn đến sự xích lại gần nhau.."
+  },
+  {
+    "question": "Cơ cấu xã hội là gì?",
+    "options": [
+      "Cơ cấu xã hội là tổng thể những cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.",
+      "Cơ cấu xã hội là tổng thể những quan hệ xã hội, cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.",
+      "Cơ cấu xã hội là tổng thể những giai cấp, tầng lớp trong một cộng đồng xã hội nhất định.",
+      "Cơ cấu xã hội là tổng thể những quan hệ xã hội giữa con người với con người trong một xã hội nhất định."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Cơ cấu xã hội là tổng thể những quan hệ xã hội, cộng đồng xã hội cùng với mối quan hệ qua lại giữa các quan hệ xã hội và cộng đồng xã hội đó.."
+  },
+  {
+    "question": "Xu hướng biến đổi của giai cấp nông dân Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội là gì?",
+    "options": [
+      "Giai cấp nông dân trở thành một bộ phận của giai cấp công nhân.",
+      "Giai cấp nông dân trở thành giai cấp giữ vai trò lãnh đạo xã hội.",
+      "Giai cấp nông dân chuyển sang sản xuất hàng hóa.",
+      "Giai cấp nông dân trở thành giai cấp thống trị xã hội."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Giai cấp nông dân chuyển sang sản xuất hàng hóa.."
+  },
+  {
+    "question": "Luận điểm “vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại” là của ai?",
+    "options": [
+      "Hồ Chí Minh.",
+      "C.Mác.",
+      "Ph. Ăngghen.",
+      "V.I. Lênin."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: V.I. Lênin.."
+  },
+  {
+    "question": "Chọn phương án đúng điền vào chỗ trống: Đội ngũ doanh nhân trong xã hội Việt Nam hiện nay là…",
+    "options": [
+      "sản phẩm của cách mạng giải phóng dân tộc ở Việt Nam.",
+      "lực lượng lãnh đạo thời kỳ đổi mới ở Việt Nam.",
+      "sản phẩm của thời kỳ đổi mới ở Việt Nam.",
+      "lực lượng khởi xướng công cuộc đổi mới ở Việt Nam."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: sản phẩm của thời kỳ đổi mới ở Việt Nam.."
+  },
+  {
+    "question": "Có mấy phương hướng cơ bản để xây dựng cơ cấu xã hội – giai cấp và tăng cường liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: 5."
+  },
+  {
+    "question": "Đâu KHÔNG phải nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam?",
+    "options": [
+      "Xây dựng quan hệ sản xuất mới xã hội chủ nghĩa.",
+      "Giữ vững vai trò lãnh đạo của Đảng Cộng sản.",
+      "Giữ lập trường chính trị – tư tưởng của giai cấp công nhân.",
+      "Xây dựng và từng bước hoàn thiện nền dân chủ xã hội chủ nghĩa."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Xây dựng quan hệ sản xuất mới xã hội chủ nghĩa.."
+  },
+  {
+    "question": "Tại sao cơ cấu xã hội – giai cấp đứng ở vị trí trung tâm, chi phối các loại hình cơ cấu xã hội khác?",
+    "options": [
+      "Cơ cấu xã hội – giai cấp không liên quan đến các đảng phái chính trị và nhà nước.",
+      "Cơ cấu xã hội – giai cấp liên quan đến các đảng phái chính trị và nhà nước, đến quyền sở hữu tư liệu sản xuất, tổ chức lao động, phân phối thu nhập…",
+      "Cơ cấu xã hội – giai cấp liên quan đến các tổ chức xã hội.",
+      "Cơ cấu xã hội – giai cấp liên quan đến các tầng lớp lao động."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Cơ cấu xã hội – giai cấp liên quan đến các đảng phái chính trị và nhà nước, đến quyền sở hữu tư liệu sản xuất, tổ chức lao động, phân phối thu nhập…."
+  },
+  {
+    "question": "Đội ngũ trí thức giữ vai trò như thế nào trong cơ cấu xã hội – giai cấp ở Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội?",
+    "options": [
+      "Là lực lượng lao động sáng tạo đặc biệt quan trọng.",
+      "Nắm giữ tư liệu sản xuất chủ yếu của xã hội.",
+      "Là lực lượng lãnh đạo.",
+      "Giữ vị trí chiến lược."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Là lực lượng lao động sáng tạo đặc biệt quan trọng.."
+  },
+  {
+    "question": "Luận điểm “Phát triển đội ngũ doanh nhân lớn mạnh về số lượng và chất lượng, có tinh thần cống hiến cho dân tộc, có chuẩn mực văn hóa, đạo đức tiến bộ và trình độ quản trị, kinh doanh giỏi” được Đảng ta khẳng định tại Đại hội lần thứ mấy?",
+    "options": [
+      "Đại hội XI.",
+      "Đại hội X.",
+      "Đại hội XIII.",
+      "Đại hội XII."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Đại hội XIII.."
+  },
+  {
+    "question": "Luận điểm “Đại đoàn toàn kết dân tộc là đường lối chiến lược của cách mạng Việt Nam, là động lực và nguồn lực to lớn trong xây dựng và bảo vệ Tổ quốc. Tăng cường khối đại đoàn kết dân tộc trên nền tảng liên minh giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức do Đảng lãnh đạo” được Đảng ta khẳng định tại Đại hội lần thứ mấy của Đảng?",
+    "options": [
+      "Đại hội XII.",
+      "Đại hội XI.",
+      "Đại hội X.",
+      "Đại hội XIII."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Đại hội XII.."
+  },
+  {
+    "question": "Theo quan điểm Hồ Chí Minh, khối đại đoàn kết dân tộc ở Việt Nam được thể hiện qua hình thức nào?",
+    "options": [
+      "Qua mặt trận dân tộc thống nhất.",
+      "Qua tổ chức Nhà nước.",
+      "Qua các tầng lớp nhân dân lao động.",
+      "Qua Đảng Cộng sản Việt Nam."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Qua mặt trận dân tộc thống nhất.."
+  }
+];
+
+const RAW_QUESTIONS_CNXHKH_CH6 = [
+  {
+    "question": "Tôn giáo ra đời dựa trên những nguồn gốc nào?",
+    "options": [
+      "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức và nguồn gốc tâm lý.",
+      "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc tâm lý.",
+      "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức.",
+      "Nguồn gốc nhận thức và nguồn gốc tâm lý."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức và nguồn gốc tâm lý.."
+  },
+  {
+    "question": "Nước ta có bao nhiêu dân tộc cùng nhau chung sống?",
+    "options": [
+      "54",
+      "56",
+      "52",
+      "50"
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: 54."
+  },
+  {
+    "question": "Dân tộc là gì?",
+    "options": [
+      "Là một hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, chính trị, văn hóa, ngôn ngữ…",
+      "Là một hình thức cộng đồng người ra đời trên cơ sở hôn nhân.",
+      "Là một hình thức cộng đồng người ra đời trên cơ sở hòa bình giữa người và người.",
+      "Là một hình thức cộng đồng người ra đời trên cơ sở huyết thống."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Là một hình thức cộng đồng người ra đời trên cơ sở quan hệ lãnh thổ, kinh tế, chính trị, văn hóa, ngôn ngữ…."
+  },
+  {
+    "question": "Đâu KHÔNG phải là nội dung trong cương lĩnh dân tộc của chủ nghĩa Mác – Lênin?",
+    "options": [
+      "Liên hiệp công nhân các dân tộc lại.",
+      "Các dân tộc hoàn toàn bình đẳng.",
+      "Các dân tộc được quyền tự quyết.",
+      "Các dân tộc thuộc địa liên hiệp lại với nhau."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Các dân tộc thuộc địa liên hiệp lại với nhau.."
+  },
+  {
+    "question": "Xét về bản chất, tôn giáo là gì?",
+    "options": [
+      "Tôn giáo là một hiện tượng xã hội – văn hóa do con người sáng tạo ra.",
+      "Tôn giáo phản ánh trung thực thế giới khách quan.",
+      "Tôn giáo mang thế giới quan duy vật.",
+      "Tôn giáo là hiện tượng tự nhiên có trước con người."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Tôn giáo là một hiện tượng xã hội – văn hóa do con người sáng tạo ra.."
+  },
+  {
+    "question": "Nguồn gốc tự nhiên, kinh tế - xã hội của tôn giáo là gì?",
+    "options": [
+      "Từ sự bất lực của con người trước các lực lượng tự nhiên và xã hội.",
+      "Từ sự phân chia giai cấp trong xã hội.",
+      "Từ nhu cầu của các lực lượng chính trị.",
+      "Từ sự xuất hiện của các cộng đồng dân tộc."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Từ sự bất lực của con người trước các lực lượng tự nhiên và xã hội.."
+  },
+  {
+    "question": "Thị tộc là hình thức cộng đồng người xuất hiện trong thời đại nào?",
+    "options": [
+      "Tư bản chủ nghĩa.",
+      "Phong kiến.",
+      "Công xã nguyên thủy.",
+      "Chiếm hữu nô lệ."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Công xã nguyên thủy.."
+  },
+  {
+    "question": "Tăng cường mối quan hệ tốt đẹp giữa dân tộc và tôn giáo ở Việt Nam được Đảng ta xác định như thế nào?",
+    "options": [
+      "Là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.",
+      "Là vấn đề cấp bách của cách mạng Việt Nam.",
+      "Là vấn đề cơ bản và cấp bách của cách mạng Việt Nam.",
+      "Là vấn đề chiến lược lâu dài của cách mạng Việt Nam."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Là vấn đề chiến lược, cơ bản, lâu dài và cấp bách của cách mạng Việt Nam.."
+  },
+  {
+    "question": "Đặc điểm của tôn giáo ở Việt Nam được thể hiện như thế nào?",
+    "options": [
+      "Các tôn giáo ở Việt Nam chủ yếu có nguồn gốc từ Việt Nam.",
+      "Các tôn giáo ở Việt Nam thường xuyên có mâu thuẫn, xung đột tôn giáo.",
+      "Các tôn giáo ở Việt Nam độc lập, không có quan hệ với các tổ chức tôn giáo nước ngoài.",
+      "Việt Nam là quốc gia có nhiều tôn giáo, tín đồ, phần lớn là nhân dân lao động, có lòng yêu nước."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Việt Nam là quốc gia có nhiều tôn giáo, tín đồ, phần lớn là nhân dân lao động, có lòng yêu nước.."
+  },
+  {
+    "question": "Theo quan điểm chủ nghĩa Mác – Lênin, quyền bình đẳng dân tộc được thể hiện như thế nào?",
+    "options": [
+      "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau trên tất cả các lĩnh vực của đời sống xã hội, không dân tộc nào được giữ đặc quyền, đặc lợi về kinh tế, chính trị, văn hóa.",
+      "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về kinh tế.",
+      "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về chính trị.",
+      "Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau về kinh tế và chính trị."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Các dân tộc đều có nghĩa vụ và quyền lợi ngang nhau trên tất cả các lĩnh vực của đời sống xã hội, không dân tộc nào được giữ đặc quyền, đặc lợi về kinh tế, chính trị, văn hóa.."
+  },
+  {
+    "question": "Đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam chịu sự chi phối mạnh mẽ của yếu tố nào?",
+    "options": [
+      "tín ngưỡng truyền thống.",
+      "các chức sắc tôn giáo.",
+      "các tổ chức giáo hội.",
+      "các tôn giáo bên ngoài."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: tín ngưỡng truyền thống.."
+  },
+  {
+    "question": "Hai xu hướng khách quan của sự phát triển dân tộc là gì?",
+    "options": [
+      "Các cộng đồng dân cư muốn tách ra để thành lập cộng đồng quốc gia dân tộc độc lập; Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.",
+      "Các dân tộc mâu thuẫn với nhau và thống nhất với nhau.",
+      "Các dân tộc vừa hợp tác vừa đấu tranh với nhau.",
+      "Các dân tộc hòa nhập với nhau và hoàn toàn bình đẳng với nhau."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Các cộng đồng dân cư muốn tách ra để thành lập cộng đồng quốc gia dân tộc độc lập; Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau.."
+  },
+  {
+    "question": "Luận điểm: “Chỉ có chủ nghĩa xã hội, chủ nghĩa cộng sản mới giải phóng được các dân tộc bị áp bức và những người lao động trên thế giới khỏi ách nô lệ.” là của ai?",
+    "options": [
+      "V.I. Lênin.",
+      "Ph. Ăngghen.",
+      "C.Mác.",
+      "Hồ Chí Minh."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Hồ Chí Minh.."
+  },
+  {
+    "question": "Theo quan điểm chủ nghĩa Mác – Lênin, giải quyết vấn đề tôn giáo phải dựa trên quan điểm nào sau đây?",
+    "options": [
+      "Quan điểm khách quan.",
+      "Quan điểm lịch sử – cụ thể.",
+      "Quan điểm thực tiễn.",
+      "Quan điểm toàn diện."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Quan điểm lịch sử – cụ thể.."
+  },
+  {
+    "question": "Tác phẩm nào của V.I.Lênin đã giúp Hồ Chí Minh tìm thấy con đường giải phóng cho dân tộc Việt Nam?",
+    "options": [
+      "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa.",
+      "Nhà nước và cách mạng.",
+      "Về quyền tự quyết dân tộc.",
+      "Về chính sách kinh tế mới."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và thuộc địa.."
+  }
+];
+
+const RAW_QUESTIONS_CNXHKH_CH7 = [
+  {
+    "question": "Một trong những chức năng cơ bản của gia đình đó là gì?",
+    "options": [
+      "chức năng thế giới quan.",
+      "chức năng định hướng lý tưởng.",
+      "chức năng pháp luật.",
+      "chức năng kinh tế và tổ chức tiêu dùng."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: chức năng kinh tế và tổ chức tiêu dùng.."
+  },
+  {
+    "question": "Vị trí của gia đình đối với xã hội được thể hiện như thế nào?",
+    "options": [
+      "Gia đình là một tổ chức chính trị của xã hội.",
+      "Gia đình là một cơ sở giáo dục của xã hội.",
+      "Gia đình là tế bào của xã hội.",
+      "Gia đình là một đơn vị kinh tế của xã hội."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Gia đình là tế bào của xã hội.."
+  },
+  {
+    "question": "Luận điểm: “Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội là gia đình” là của ai?",
+    "options": [
+      "C.Mác",
+      "V.I. Lênin.",
+      "Ph. Ăngghen.",
+      "Hồ Chí Minh."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Hồ Chí Minh.."
+  },
+  {
+    "question": "Để xây dựng gia đình trong thời kỳ quá độ lên chủ nghĩa xã hội, cần dựa trên cơ sở nào?",
+    "options": [
+      "Cơ sở kinh tế – xã hội; cơ sở chính trị – xã hội; cơ sở văn hóa; chế độ hôn nhân tiến bộ.",
+      "Cơ sở kinh tế – xã hội; cơ sở chính trị – xã hội; cơ sở văn hóa.",
+      "Cơ sở kinh tế; cơ sở chính trị.",
+      "Cơ sở kinh tế – xã hội; cơ sở chính trị – xã hội."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Cơ sở kinh tế – xã hội; cơ sở chính trị – xã hội; cơ sở văn hóa; chế độ hôn nhân tiến bộ.."
+  },
+  {
+    "question": "Chức năng nào là chức năng đặc thù của gia đình?",
+    "options": [
+      "Chức năng nuôi dưỡng, giáo dục.",
+      "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình.",
+      "Chức năng kinh tế.",
+      "Chức năng tái sản xuất ra con người."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Chức năng tái sản xuất ra con người.."
+  },
+  {
+    "question": "Xét về chức năng kinh tế, đặc thù của gia đình mà các đơn vị kinh tế khác không có được là gì?",
+    "options": [
+      "Tái sản xuất ra con người.",
+      "Thỏa mãn nhu cầu vật chất.",
+      "Tái sản xuất ra tư liệu sản xuất.",
+      "Thỏa mãn nhu cầu tinh thần."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Tái sản xuất ra con người.."
+  },
+  {
+    "question": "Sự tác động của gia đình đối với sự phát triển của xã hội không phụ thuộc vào yếu tố nào sau đây?",
+    "options": [
+      "Phụ thuộc vào bản chất của từng chế độ xã hội.",
+      "Phụ thuộc vào đường lối chính sách của giai cấp cầm quyền.",
+      "Phụ thuộc vào mô hình, kết cấu, đặc điểm của mỗi gia đình trong lịch sử.",
+      "Phụ thuộc vào yếu tố chủ quan của người làm chủ gia đình."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Phụ thuộc vào yếu tố chủ quan của người làm chủ gia đình.."
+  },
+  {
+    "question": "Xu hướng nào sau đây thể hiện sự biến đổi về chức năng tái sản xuất ra con người của gia đình ?",
+    "options": [
+      "Xu hướng người đàn ông nắm quyền lực trong gia đình.",
+      "Xu hướng càng đông con càng tốt.",
+      "Xu hướng trọng nam khinh nữ tăng lên.",
+      "Xu hướng giảm số con và giảm nhu cầu nhất thiết phải có con trai."
+    ],
+    "correctIndex": 3,
+    "explanation": "Đáp án đúng là: Xu hướng giảm số con và giảm nhu cầu nhất thiết phải có con trai.."
+  },
+  {
+    "question": "Hôn nhân tiến bộ là hôn nhân được xây dựng trên cơ sở nào?",
+    "options": [
+      "Hôn nhân một vợ một chồng, vợ chồng bình đẳng.",
+      "Hôn nhân đa thê.",
+      "Hôn nhân bền vững không được phép ly hôn.",
+      "Hôn nhân quần hôn."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Hôn nhân một vợ một chồng, vợ chồng bình đẳng.."
+  },
+  {
+    "question": "Chức năng nào của gia đình đáp ứng nhu cầu về sức lao động của xã hội và duy trì sự trường tồn của xã hội?",
+    "options": [
+      "Chức năng tái sản xuất ra con người.",
+      "Chức năng nuôi dưỡng, giáo dục.",
+      "Chức năng kinh tế và tổ chức tiêu dùng.",
+      "Chức năng duy trì tình cảm gia đình."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Chức năng tái sản xuất ra con người.."
+  },
+  {
+    "question": "Chức năng thỏa mãn nhu cầu tâm sinh lý, duy trì tình cảm gia đình được thể hiện như thế nào?",
+    "options": [
+      "Gia đình là nơi thỏa mãn nhu cầu tình cảm, văn hóa, tinh thần cho các thành viên, đảm bảo sự cân bằng tâm lý, bảo vệ, chăm sóc sức khỏe cho những thành viên trong gia đình.",
+      "Gia đình còn là một đơn vị tiêu dùng trong xã hội.",
+      "Gia đình tham gia trực tiếp vào quá trình sản xuất và tái sản xuất ra tư liệu sản xuất và tư liệu tiêu dùng.",
+      "Gia đình là môi trường văn hóa, giáo dục, mỗi thành viên đều là chủ thể sáng tạo văn hóa, chủ thể giáo dục, cũng là người hưởng thụ các giá trị văn hóa."
+    ],
+    "correctIndex": 0,
+    "explanation": "Đáp án đúng là: Gia đình là nơi thỏa mãn nhu cầu tình cảm, văn hóa, tinh thần cho các thành viên, đảm bảo sự cân bằng tâm lý, bảo vệ, chăm sóc sức khỏe cho những thành viên trong gia đình.."
+  },
+  {
+    "question": "Đâu KHÔNG phải là phương hướng xây dựng gia đình Việt Nam hiện nay?",
+    "options": [
+      "Kế thừa những giá trị của gia đình truyền thống, đồng thời tiếp thu những tiến bộ của nhân loại về gia đình.",
+      "Khuyến khích các gia đình sinh nhiều con.",
+      "Đẩy mạnh phát triển kinh tế – xã hội, nâng cao đời sống vật chất, kinh tế hộ gia đình.",
+      "Phát triển và nâng cao chất lượng phong trào xây dựng gia đình văn hóa."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Khuyến khích các gia đình sinh nhiều con.."
+  },
+  {
+    "question": "Yếu tố nào quyết định nhất đến sự thay thế của các hình thức gia đình trong lịch sử?",
+    "options": [
+      "Yếu tố tâm linh.",
+      "Yếu tố kinh tế.",
+      "Yếu tố chính trị.",
+      "Yếu tố văn hóa."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Yếu tố kinh tế.."
+  },
+  {
+    "question": "Tác phẩm “Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước” là của ai?",
+    "options": [
+      "C.Mác.",
+      "V.I. Lênin.",
+      "Ph. Ăngghen.",
+      "Hồ Chí Minh."
+    ],
+    "correctIndex": 2,
+    "explanation": "Đáp án đúng là: Ph. Ăngghen.."
+  },
+  {
+    "question": "“Tư liệu sản xuất chuyển thành tài sản chung thì gia đình cá thể sẽ không còn là đơn vị kinh tế của xã hội nữa. Nền kinh tế tư nhân biến thành một ngành lao động xã hội. Việc nuôi dạy con cái trở thành công việc của xã hội” Luận điểm này của Ph.Ăngghen có ý nghĩa như thế nào?",
+    "options": [
+      "Xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ vai trò của nhà nước.",
+      "Xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ tình trạng bất bình đẳng nam nữ; cơ sở để xây dựng gia đình mới.",
+      "Xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ đấu tranh giai cấp.",
+      "Xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ các hình thức gia đình."
+    ],
+    "correctIndex": 1,
+    "explanation": "Đáp án đúng là: Xóa bỏ tư hữu về tư liệu sản xuất là xóa bỏ tình trạng bất bình đẳng nam nữ; cơ sở để xây dựng gia đình mới.."
+  }
+];
+
 
 const ALL_CNXHKH_QUESTIONS = [
   ...RAW_QUESTIONS_CNXHKH_CH1,
   ...RAW_QUESTIONS_CNXHKH_CH2,
   ...RAW_QUESTIONS_CNXHKH_CH3,
-  ...RAW_QUESTIONS_CNXHKH_CH4
+  ...RAW_QUESTIONS_CNXHKH_CH4,
+  ...RAW_QUESTIONS_CNXHKH_CH5,
+  ...RAW_QUESTIONS_CNXHKH_CH6,
+  ...RAW_QUESTIONS_CNXHKH_CH7
 ];
 
 const EXAMS_DATA_CNXHKH = {
   1: {
     id: 1,
     code: "CNXH-FULL",
-    title: "Đề Thi 01 - Đề Tổng Hợp Toàn Diện (Full 86 Câu)",
-    description: "Bộ đề trọn vẹn 86 câu hỏi trắc nghiệm giữa kỳ bao quát toàn diện cả 4 chương học phần Chủ Nghĩa Xã Hội Khoa Học.",
+    title: "Đề Thi 01 - Đề Tổng Hợp Toàn Diện (Full 131 Câu)",
+    description: "Bộ đề trọn vẹn 131 câu hỏi trắc nghiệm bao quát toàn diện cả 7 chương học phần Chủ Nghĩa Xã Hội Khoa Học.",
     timePerQuestion: 25,
     questions: formatQuestionList(ALL_CNXHKH_QUESTIONS, "Câu")
   },
@@ -4701,9 +5323,33 @@ const EXAMS_DATA_CNXHKH = {
   },
   6: {
     id: 6,
+    code: "CNXH-CH5",
+    title: "Đề Thi 06 - Chương 5: Cơ Cấu Xã Hội - Giai Cấp & Liên Minh (15 Câu)",
+    description: "Cơ cấu xã hội – giai cấp, quy luật biến đổi và liên minh giai cấp công nhân, nông dân, trí thức trong thời kỳ quá độ lên CNXH.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_CNXHKH_CH5, "C5")
+  },
+  7: {
+    id: 7,
+    code: "CNXH-CH6",
+    title: "Đề Thi 07 - Chương 6: Vấn Đề Dân Tộc & Tôn Giáo Trong TKQĐ (15 Câu)",
+    description: "Cương lĩnh dân tộc Mác - Lênin, bản chất và nguồn gốc tôn giáo, đặc điểm quan hệ dân tộc và tôn giáo ở Việt Nam.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_CNXHKH_CH6, "C6")
+  },
+  8: {
+    id: 8,
+    code: "CNXH-CH7",
+    title: "Đề Thi 08 - Chương 7: Vấn Đề Gia Đình Trong TKQĐ Lên CNXH (15 Câu)",
+    description: "Vị trí, chức năng đặc thù của gia đình, cơ sở xây dựng gia đình mới và phương hướng xây dựng gia đình Việt Nam hiện nay.",
+    timePerQuestion: 25,
+    questions: formatQuestionList(RAW_QUESTIONS_CNXHKH_CH7, "C7")
+  },
+  9: {
+    id: 9,
     code: "CNXH-VIP",
-    title: "Đề Thi 06 - Thi Thử Giữa Kỳ Chuẩn VIP (86 Câu Xáo Trộn)",
-    description: "Bộ đề thi thử giữa kỳ chuẩn hóa xáo trộn ngẫu nhiên toàn bộ 86 câu hỏi giúp rèn luyện phản xạ nhanh và thuộc lòng 100%.",
+    title: "Đề Thi 09 - Thi Thử Toàn Diện Chuẩn VIP (131 Câu Xáo Trộn)",
+    description: "Bộ đề thi thử chuẩn hóa xáo trộn ngẫu nhiên toàn bộ 131 câu hỏi giúp rèn luyện phản xạ nhanh và thuộc lòng 100%.",
     timePerQuestion: 25,
     questions: formatQuestionList(ALL_CNXHKH_QUESTIONS, "Đề Thi")
   }
@@ -4716,33 +5362,39 @@ const SUBJECTS_DATA = {
     id: 'cnxhkh',
     name: 'Chủ Nghĩa Xã Hội Khoa Học',
     shortName: 'CNXHKH',
-    fullName: 'Chủ Nghĩa Xã Hội Khoa Học (Giữa Kỳ)',
+    fullName: 'Chủ Nghĩa Xã Hội Khoa Học (Toàn Diện)',
     englishName: 'Scientific Socialism',
     icon: 'fa-solid fa-scale-balanced',
     secondaryIcon: 'fa-solid fa-landmark',
     accentColor: '#f43f5e',
     gradient: 'linear-gradient(135deg, #e11d48 0%, #f97316 50%, #eab308 100%)',
-    badgeText: 'Học Phần: CNXH Khoa Học (Giữa Kỳ)',
-    heroTitle: 'Ôn Luyện Giữa Kỳ',
+    badgeText: 'Học Phần: CNXH Khoa Học (7 Chương)',
+    heroTitle: 'Ôn Luyện Đề Thi',
     heroSubtitle: 'Chủ Nghĩa Xã Hội Khoa Học',
-    heroDesc: 'Trọn bộ 86 câu hỏi trắc nghiệm trọng tâm bao quát 4 chương: Nhập môn CNXHKH, Sứ mệnh lịch sử giai cấp công nhân, CNXH & thời kỳ quá độ, Dân chủ & Nhà nước XHCN.',
+    heroDesc: 'Trọn bộ 131 câu hỏi trắc nghiệm trọng tâm bao quát 7 chương: Nhập môn CNXHKH, Sứ mệnh lịch sử GCCN, CNXH & TKQĐ, Dân chủ & Nhà nước XHCN, Cơ cấu XH - giai cấp, Dân tộc & Tôn giáo, Gia đình.',
     theoryTitle: 'Cẩm Nang Lý Thuyết Chủ Nghĩa Xã Hội Khoa Học',
-    theoryDesc: 'Tóm tắt cốt lõi 4 chương học phần CNXHKH bám sát đề thi và hệ thống quan điểm Mác - Lênin',
-    theorySearchPlaceholder: 'Tìm kiếm luận điểm, Mác, Ăngghen, Lênin, Gôta, NEP, 3 phát kiến, 8 đặc trưng...',
-    theoryBannerTitle: 'Cẩm Nang Lý Thuyết 4 Chương',
-    theoryBannerDesc: 'Nhập môn CNXHKH, Sứ mệnh lịch sử giai cấp công nhân, CNXH & Thời kỳ quá độ, Dân chủ & Nhà nước XHCN.',
+    theoryDesc: 'Tóm tắt cốt lõi 7 chương học phần CNXHKH bám sát đề thi và hệ thống quan điểm Mác - Lênin',
+    theorySearchPlaceholder: 'Tìm kiếm luận điểm, Mác, Ăngghen, Lênin, Gôta, NEP, liên minh giai cấp, dân tộc, tôn giáo, gia đình...',
+    theoryBannerTitle: 'Cẩm Nang Lý Thuyết 7 Chương',
+    theoryBannerDesc: 'Nhập môn CNXHKH, Sứ mệnh lịch sử GCCN, CNXH & TKQĐ, Dân chủ & Nhà nước XHCN, Cơ cấu XH - giai cấp, Dân tộc & Tôn giáo, Gia đình.',
     theoryData: THEORY_DATA_CNXHKH,
     chapters: [
       { id: 1, name: 'Chương 1: Nhập môn CNXHKH', label: 'Chương 1', icon: 'fa-solid fa-book-bookmark' },
       { id: 2, name: 'Chương 2: Sứ mệnh lịch sử GCCN', label: 'Chương 2', icon: 'fa-solid fa-industry' },
       { id: 3, name: 'Chương 3: CNXH & Thời kỳ quá độ', label: 'Chương 3', icon: 'fa-solid fa-flag' },
-      { id: 4, name: 'Chương 4: Dân chủ & Nhà nước XHCN', label: 'Chương 4', icon: 'fa-solid fa-scale-balanced' }
+      { id: 4, name: 'Chương 4: Dân chủ & Nhà nước XHCN', label: 'Chương 4', icon: 'fa-solid fa-scale-balanced' },
+      { id: 5, name: 'Chương 5: Cơ cấu XH – giai cấp & Liên minh', label: 'Chương 5', icon: 'fa-solid fa-users-between-lines' },
+      { id: 6, name: 'Chương 6: Dân tộc & Tôn giáo', label: 'Chương 6', icon: 'fa-solid fa-earth-asia' },
+      { id: 7, name: 'Chương 7: Gia đình trong TKQĐ lên CNXH', label: 'Chương 7', icon: 'fa-solid fa-house-chimney-user' }
     ],
     rawQuestions: {
       1: RAW_QUESTIONS_CNXHKH_CH1,
       2: RAW_QUESTIONS_CNXHKH_CH2,
       3: RAW_QUESTIONS_CNXHKH_CH3,
-      4: RAW_QUESTIONS_CNXHKH_CH4
+      4: RAW_QUESTIONS_CNXHKH_CH4,
+      5: RAW_QUESTIONS_CNXHKH_CH5,
+      6: RAW_QUESTIONS_CNXHKH_CH6,
+      7: RAW_QUESTIONS_CNXHKH_CH7
     },
     allQuestions: ALL_CNXHKH_QUESTIONS,
     exams: EXAMS_DATA_CNXHKH,

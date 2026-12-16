@@ -1,7 +1,7 @@
 /* =========================================================
    EXAMMASTER - CLEAN MINIMALIST MULTI-SUBJECT LEARNING PLATFORM
    Hỗ trợ 4 Học Phần Toàn Diện:
-   1. Chủ Nghĩa Xã Hội Khoa Học (cnxhkh) - 86 câu hỏi trọng tâm
+   1. Chủ Nghĩa Xã Hội Khoa Học (cnxhkh) - 131 câu hỏi trọng tâm (7 chương)
    2. Tư Tưởng Hồ Chí Minh (hochiminh) - 80 câu hỏi trọng tâm
    3. Khởi Nghiệp Kinh Doanh & Đổi Mới Sáng Tạo (startup) - 80 câu
    4. English for Logistics & Supply Chain (logistics) - 70 câu
@@ -37,7 +37,7 @@ function loadStoredHighScores() {
   }
 
   return {
-    cnxhkh: data.cnxhkh || { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0 },
+    cnxhkh: data.cnxhkh || { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0 },
     hochiminh: data.hochiminh || { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 },
     startup: data.startup || { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 },
     logistics: data.logistics || { "1": 0, "2": 0, "3": 0, "4": 0, "5": 0 }
@@ -824,7 +824,7 @@ function updateHeroBanner() {
     if (!sub) return;
 
     if (elems.heroBadge) {
-      elems.heroBadge.innerHTML = `<i class="${sub.icon}"></i> Học Phần: ${sub.shortName} (Giữa Kỳ)`;
+      elems.heroBadge.innerHTML = `<i class="${sub.icon}"></i> ${sub.badgeText || `Học Phần: ${sub.shortName}`}`;
     }
     if (elems.heroTitle) {
       elems.heroTitle.innerHTML = `${sub.heroTitle} <span class="gradient-text" id="heroTitleGradient">${sub.heroSubtitle}</span>`;
@@ -2156,7 +2156,7 @@ function getCleanQuestionText(text) {
 function detectQuestionSubjectAndChapter(cleanText) {
   // Check CNXHKH
   if (SUBJECTS_DATA.cnxhkh && SUBJECTS_DATA.cnxhkh.rawQuestions) {
-    for (let ch = 1; ch <= 4; ch++) {
+    for (let ch = 1; ch <= 7; ch++) {
       const rawList = SUBJECTS_DATA.cnxhkh.rawQuestions[ch];
       if (rawList && rawList.some(q => q.question.trim() === cleanText)) {
         return { subjectId: 'cnxhkh', chapter: ch };
